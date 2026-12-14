@@ -1,0 +1,73 @@
+{
+  "mode": "offline static QA",
+  "results": [
+    {
+      "test": "all original HTML pages included",
+      "passed": true,
+      "detail": "84 original plus conversion guard"
+    },
+    {
+      "test": "all pages have noindex",
+      "passed": true,
+      "detail": "85 pages"
+    },
+    {
+      "test": "all original QA pages labeled",
+      "passed": true,
+      "detail": "banner"
+    },
+    {
+      "test": "article listing",
+      "passed": true,
+      "detail": "73 cards, fully present in static HTML"
+    },
+    {
+      "test": "article controls",
+      "passed": true,
+      "detail": "search / filter / load-more controls preserved"
+    },
+    {
+      "test": "all source HTML files present",
+      "passed": true,
+      "detail": "84"
+    },
+    {
+      "test": "partial video guard",
+      "passed": true,
+      "detail": "4 disabled; one complete-segment video available (playback not verified)"
+    },
+    {
+      "test": "no direct live conversion links in preview HTML",
+      "passed": true,
+      "detail": "0 live targets"
+    },
+    {
+      "test": "QA conversion links",
+      "passed": true,
+      "detail": "both local paths"
+    },
+    {
+      "test": "no tracking initialization present",
+      "passed": true,
+      "detail": "0 tracking scripts"
+    },
+    {
+      "test": "robots crawl disabled",
+      "passed": true,
+      "detail": "no sitemap in QA output"
+    },
+    {
+      "test": "deployment headers",
+      "passed": true,
+      "detail": "noindex and same-origin connect"
+    },
+    {
+      "test": "image paths",
+      "passed": true,
+      "detail": {
+        "missing_unhandled_image_refs": []
+      }
+    }
+  ],
+  "allPassed": true
+}

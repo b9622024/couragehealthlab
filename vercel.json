@@ -1,0 +1,17 @@
+{
+  "buildCommand": "python3 tools/build_preview.py",
+  "outputDirectory": "preview-dist",
+  "framework": null,
+  "rewrites": [
+    {"source": "/about", "destination": "/about.html"},
+    {"source": "/learn", "destination": "/learn.html"},
+    {"source": "/line", "destination": "/preview-action.html?target=line"},
+    {"source": "/quiz", "destination": "/preview-action.html?target=quiz"}
+  ],
+  "redirects": [{"source": "/kit", "destination": "/learn", "permanent": false}],
+  "headers": [{"source": "/(.*)", "headers": [
+    {"key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive"},
+    {"key": "Content-Security-Policy", "value": "script-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; frame-ancestors 'none'"},
+    {"key": "Referrer-Policy", "value": "no-referrer"}
+  ]}]
+}

@@ -4,12 +4,12 @@
     {
       "test": "all original HTML pages included",
       "passed": true,
-      "detail": "84 original plus conversion guard"
+      "detail": "87 original plus conversion guard"
     },
     {
       "test": "all pages have noindex",
       "passed": true,
-      "detail": "85 pages"
+      "detail": "88 pages"
     },
     {
       "test": "all original QA pages labeled",
@@ -29,7 +29,7 @@
     {
       "test": "all source HTML files present",
       "passed": true,
-      "detail": "84"
+      "detail": "87"
     },
     {
       "test": "partial video guard",

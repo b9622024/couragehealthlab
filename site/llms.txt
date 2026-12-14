@@ -28,6 +28,12 @@
 - [外食策略分類](https://couragehealthlab.com/articles/category-eating-out.html): 外食、超商、聚餐與飲料選擇策略文章與常見問題
 - [減脂原理分類](https://couragehealthlab.com/articles/category-fat-loss-principles.html): 熱量赤字、斷食、生酮與代謝原理文章與常見問題
 
+## 主題閱讀指南
+- [內臟脂肪與腹部健康](https://couragehealthlab.com/articles/topic-visceral-fat.html): 從肚子硬硬的、腰圍與體脂計疑問出發，循序閱讀可樂吉既有的腹部健康、脂肪代謝與身體數據衛教文章。
+- [體脂計與身體數據判讀](https://couragehealthlab.com/articles/topic-body-composition.html): 依閱讀順序整理體脂計、基礎代謝、體重與體脂數字，以及肌肉脂肪體積等相關衛教文章。
+- [體重卡關與生活習慣](https://couragehealthlab.com/articles/topic-weight-plateau.html): 整理體重卡關、代謝適應、睡眠、食慾與壓力相關既有衛教文章，不把停滯簡化成意志力問題。
+- [健康內容實戰計畫](https://couragehealthlab.com/learn): 健康創作技能與經營方向的正式內容頁。
+
 ## 文章索引
 - [消耗 7700 大卡，就會少 1 公斤脂肪嗎？](https://couragehealthlab.com/articles/7700-calories-one-kg-fat.html): 7700 大卡約等於 1 公斤脂肪組織的能量估算，卻不是保證少 1 公斤的時間表。減重時水分、肌肉與代謝適應都會影響速度，應看 4 週趨勢、腰圍與可持續性，而非只用公式判斷成敗。
 - [喝酒臉紅是酒量差嗎？ALDH2、追酒文化與健康警訊](https://couragehealthlab.com/articles/alcohol-flush-health-risk.html): 喝酒臉紅常與 ALDH2 酵素活性不足、乙醛累積有關，是身體的警訊而不是練酒量的理由；台灣近半數人有酒精不耐，追酒文化更不該把不喝當成不給面子。

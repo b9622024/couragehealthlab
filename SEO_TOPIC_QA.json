@@ -1,0 +1,88 @@
+{
+  "mode": "offline SEO / topic-link QA",
+  "checks": [
+    {
+      "test": "all JSON-LD parses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "test": "no duplicate/empty titles",
+      "passed": true,
+      "detail": 87
+    },
+    {
+      "test": "all pages exactly one H1",
+      "passed": true,
+      "detail": 87
+    },
+    {
+      "test": "unique sitemap URLs",
+      "passed": true,
+      "detail": 85
+    },
+    {
+      "test": "learn sitemap direct canonical",
+      "passed": true,
+      "detail": "published route /learn (not /kit redirect)"
+    },
+    {
+      "test": "all sitemap routes resolve to local source",
+      "passed": true,
+      "detail": 85
+    },
+    {
+      "test": "73 existing article cards unchanged",
+      "passed": true,
+      "detail": 73
+    },
+    {
+      "test": "topic-visceral-fat: visible linked reading guide + structured data",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "test": "topic-visceral-fat: discoverable metadata / sitemap / navigation",
+      "passed": true,
+      "detail": "/articles/topic-visceral-fat.html"
+    },
+    {
+      "test": "topic-body-composition: visible linked reading guide + structured data",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "test": "topic-body-composition: discoverable metadata / sitemap / navigation",
+      "passed": true,
+      "detail": "/articles/topic-body-composition.html"
+    },
+    {
+      "test": "topic-weight-plateau: visible linked reading guide + structured data",
+      "passed": true,
+      "detail": 8
+    },
+    {
+      "test": "topic-weight-plateau: discoverable metadata / sitemap / navigation",
+      "passed": true,
+      "detail": "/articles/topic-weight-plateau.html"
+    },
+    {
+      "test": "all reciprocal article backlinks",
+      "passed": true,
+      "detail": {
+        "unique_articles": 18,
+        "memberships": 22
+      }
+    },
+    {
+      "test": "source article text, original medical claims and citations retained",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "allPassed": true,
+  "hubs": 3,
+  "linked_articles": 18,
+  "sitemap_urls": 85,
+  "existing_legacy_issue": "ai-health.html canonical /kit redirects to /learn; retain current route/content until legacy consolidation explicitly decided"
+}

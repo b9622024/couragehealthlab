@@ -17,7 +17,8 @@ idx=html.fromstring((out/'articles/index.html').read_text())
 cards=idx.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," article-card ") and @data-category]')
 run('article listing',len(cards)==73,f'{len(cards)} cards, fully present in static HTML')
 run('article controls',all(idx.xpath('//*[@'+attr+']') for attr in ('data-article-search','data-article-filter','data-article-load-more')),'search / filter / load-more controls preserved')
-run('all source HTML files present',len(orig)==84,str(len(orig)))
+hubs=json.loads((root/'tools/topic_hubs.json').read_text()) if (root/'tools/topic_hubs.json').is_file() else []
+run('all source HTML files present',len(orig)==84+len(hubs),str(len(orig)))
 learn=html.fromstring((out/'learn.html').read_text())
 run('partial video guard',len(learn.xpath('//*[@class="qa-video-missing"]'))==4 and len(learn.xpath('//video[@data-video="body-fat-scale"]'))==1,'4 disabled; one complete-segment video available (playback not verified)')
 links=[x for f,t in trees for x in t.xpath('//a/@href')]

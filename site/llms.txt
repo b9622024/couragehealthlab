@@ -1,0 +1,103 @@
+# 可樂吉健康研究所 Courage Health Lab
+
+> 由崇銘老師主理的一對一線上減重陪跑與健康知識品牌。陪跑以 LINE 線上進行、不限地區，每天關心、每週回顧；台北大同區實體店面採預約制。用工程師的邏輯找卡點、用陪跑的方式走下去，陪外食多、沒時間運動、少吃仍卡關的人一步步調整飲食與習慣。提供免費諮詢、三天體驗與星數減脂行動測驗（象徵性自我探索，非醫療診斷）。
+
+## 主要頁面
+- [首頁](https://couragehealthlab.com/): 服務介紹、陪跑方式、學員故事、常見問題
+- [關於崇銘老師](https://couragehealthlab.com/about): 作者介紹、減重陪跑方式、產品使用原則、學員故事
+- [健康知識文章](https://couragehealthlab.com/articles/): 持續更新的衛教文章，附參考資料與研究限制
+- [星數減脂行動測驗](https://couragehealthlab.com/quiz): 約 3 分鐘，找出減脂卡點類型
+- [LINE 官方帳號](https://couragehealthlab.com/line): 免費諮詢與測驗解析聯絡入口
+- [AI 健康創作技能包](https://couragehealthlab.com/kit): 用手機加 AI 製作健康短影片的免費技能包
+
+## 陪跑服務透明資訊
+- 固定教練：全程由崇銘老師本人一對一陪跑，不換客服、不輪班回覆
+- 方式：LINE 線上進行、不限地區；每天三餐飲食關心與回覆，通常一小時內回覆（忙碌時稍晚，不會隔天才處理）
+- 追蹤：每週回顧體重、腰圍與體脂趨勢，卡住時一起調整
+- 期程：通常 3–6 個月，不承諾特定減重公斤數
+- 價格公開：免費諮詢先確認適合度；三天減脂體驗 NT$1,499；完整陪跑每月餐費預算約 NT$10,000–15,000，依個人狀況調整，決定前先講清楚
+- 定位：崇銘老師是減重陪跑教練，陪跑不取代醫療診斷與治療
+
+## 聯絡資訊
+- 地址：台北市大同區延平北路四段82號（採預約制）
+- 電話：0988-541-215
+- [Google 商家檔案](https://www.google.com/maps/search/?api=1&query=可樂吉健康研究所+台北市大同區延平北路四段82號): 4.9 星・194 則評論
+
+- [身體訊號分類](https://couragehealthlab.com/articles/category-body-signals.html): 肚子硬、嘴饞、睡眠與壓力等身體訊號判讀文章與常見問題
+- [數字判讀分類](https://couragehealthlab.com/articles/category-numbers.html): 體脂計、熱量公式、健檢數字判讀文章與常見問題
+- [外食策略分類](https://couragehealthlab.com/articles/category-eating-out.html): 外食、超商、聚餐與飲料選擇策略文章與常見問題
+- [減脂原理分類](https://couragehealthlab.com/articles/category-fat-loss-principles.html): 熱量赤字、斷食、生酮與代謝原理文章與常見問題
+
+## 文章索引
+- [消耗 7700 大卡，就會少 1 公斤脂肪嗎？](https://couragehealthlab.com/articles/7700-calories-one-kg-fat.html): 7700 大卡約等於 1 公斤脂肪組織的能量估算，卻不是保證少 1 公斤的時間表。減重時水分、肌肉與代謝適應都會影響速度，應看 4 週趨勢、腰圍與可持續性，而非只用公式判斷成敗。
+- [喝酒臉紅是酒量差嗎？ALDH2、追酒文化與健康警訊](https://couragehealthlab.com/articles/alcohol-flush-health-risk.html): 喝酒臉紅常與 ALDH2 酵素活性不足、乙醛累積有關，是身體的警訊而不是練酒量的理由；台灣近半數人有酒精不耐，追酒文化更不該把不喝當成不給面子。
+- [大胃王狂吃一天，隔天體重為什麼可能反而降？](https://couragehealthlab.com/articles/big-eater-weight-next-day.html): 體重計量到的是當下身體裝了多少東西，不等於已吸收的熱量；高纖原型食物與加工食品的吸收差異，也會影響結果。
+- [把體脂計年齡改大10歲，基礎代謝為什麼就變了？](https://couragehealthlab.com/articles/body-fat-scale-age-setting.html): 體脂計顯示的基礎代謝不是直接量到的，而是用電阻與身高、體重、年齡推算；改年齡設定，數字自然跟著變。
+- [體脂計不是直接看到脂肪，數字其實是推算出來的](https://couragehealthlab.com/articles/body-fat-scale.html): 體脂計用微弱電流測阻抗，再推算水分、肌肉與脂肪，所以數字會受喝水、運動與量測時間影響。崇銘老師整理正確量法與判讀方式。
+- [體脂越低越好嗎？過低可能影響荷爾蒙、骨骼與免疫](https://couragehealthlab.com/articles/body-fat-too-low-risks.html): 體脂不是越低越健康：長期能量不足與過低體脂可能影響月經、睪固酮、骨骼、免疫與情緒。台灣常用理想範圍 30 歲以上男性 17–23%、女性 20–27%，但仍要看個人狀況與測量誤差。
+- [御飯糰、貝果、吐司、肉包哪個熱量高？常見早餐澱粉比較](https://couragehealthlab.com/articles/breakfast-starch-comparison.html): 鮮肉包脂肪最高、貝果碳水最多、吐司單片熱量最低但易翻倍、御飯糰居中。四者蛋白質都不足，判讀重點是份量與搭配。
+- [一杯全糖珍奶約 62 公克糖，超過一天建議上限？](https://couragehealthlab.com/articles/bubble-tea-sugar.html): 700毫升大杯全糖珍奶含糖約62公克，約12顆方糖，超過國健署以2000大卡估算的一天約50公克上限；改微糖就是好的開始。
+- [體重×26就是減脂熱量嗎？公式只是起點，不是答案](https://couragehealthlab.com/articles/calorie-calculation-weight-times-26.html): 體重乘以26的算法有指引依據，但它假設每公斤都一樣耗能。脂肪與肌肉耗能遠低於26大卡，體重越重越容易算過頭，應先估算、執行兩週再調整。
+- [已經熱量赤字了為什麼還沒瘦？問題可能不在意志力](https://couragehealthlab.com/articles/calorie-deficit-not-losing-weight.html): 熱量赤字能解釋體重為什麼下降，卻沒告訴你如何長期做到。超加工食品、睡眠不足與飲食方式是否能持續，都會影響實際吃進多少；先找出卡關原因，比只盯著熱量數字更重要。
+- [減重不用戒麵，要注意的是麵旁邊那些東西](https://couragehealthlab.com/articles/can-you-eat-noodles.html): 同份主食白飯與白麵條熱量相近，吃麵容易胖常是油醬、湯頭與份量。崇銘老師整理研究脈絡、鈉與水腫判讀，以及外食點麵方法。
+- [洗冷水澡能減肥嗎？褐色脂肪一天多燒不到20大卡](https://couragehealthlab.com/articles/cold-shower-brown-fat.html): 冷刺激確實可能啟動褐色脂肪，但研究估算一天多燒不到20大卡；冷水澡可當精神習慣，不能當主要減重工具。
+- [喝冷水還是熱水比較能減脂？關鍵其實是喝水量嗎？](https://couragehealthlab.com/articles/cold-vs-warm-water-weight-loss.html): 冷水能提高代謝的說法證據不一致，效果即使存在也很小；熱水也沒有被證實更能減脂。真正較有幫助的是喝足夠的水、餐前適量喝水增加飽足，並把含糖飲料換成白開水。
+- [超商雞胸肉有磷酸鹽，吃久了會洗腎嗎？誰要特別注意](https://couragehealthlab.com/articles/convenience-store-chicken-phosphate.html): 一般健康成人偶爾吃一包超商雞胸肉，不等於會洗腎；但磷酸鹽添加物的磷吸收率較高，腎功能不佳、需控磷或洗腎者要特別小心成分表與總攝取量。
+- [超商「高蛋白」標示怎麼看？涼麵 19 克蛋白質和雞胸肉差在哪](https://couragehealthlab.com/articles/convenience-store-high-protein.html): 蛋白質克數相近，不代表熱量與蛋白質品質相同：看超商高蛋白食品要同時看總熱量、成分來源與胺基酸品質，標示值還有法規容許的誤差範圍。
+- [CPB 飲食真的能快速減脂嗎？雞肉、馬鈴薯、花椰菜為什麼讓人吃得比較穩？](https://couragehealthlab.com/articles/cpb-diet-chicken-potato-broccoli.html): CPB 不是新創療法，也沒有神奇燃脂效果；它能幫忙，是因為蛋白質、飽足主食與高纖蔬菜讓餐盤單純、份量好控制。長期只吃三樣，則有單調與營養不均的限制。
+- [火鍋蟹肉棒塑膠套到底拆不拆？食藥署建議先拆再下鍋](https://couragehealthlab.com/articles/crab-stick-plastic-wrap-hotpot.html): 食藥署指出塑膠耐熱溫度依材質而異、高溫下結構較不安定，料理前拆掉蟹肉棒塑膠套是最保險的做法；但這不等於證實不拆就一定吃進塑化劑或中毒。
+- [減脂時一直嘴饞，是意志力太差嗎？先分清真餓與情境觸發](https://couragehealthlab.com/articles/cravings-during-dieting.html): 減脂嘴饞不一定是意志力差，常見原因是距離上一餐太久、蛋白質不足、睡眠不足與壓力。先分清生理飢餓與情境觸發，再用暫停、補水與高蛋白點心應對。
+- [每天都有排便，為什麼體重還是瘦很慢？](https://couragehealthlab.com/articles/daily-bowel-movement-weight-loss.html): 每天排便、體重偶爾變輕，不等於體脂下降：排便後少的多半是水分與腸道內容物。判讀減脂進度要看數週趨勢、腰圍與飲食活動，而不是單日體重。
+- [喝代糖飲料真的會致癌嗎？2B 類到底是什麼意思？](https://couragehealthlab.com/articles/diet-soda-cancer-risk.html): 2023 年被列為 IARC 2B 類的是阿斯巴甜，不是所有代糖；2B 代表證據有限、可能致癌，不等於已證實喝了會致癌。偶爾喝無糖飲料不必恐慌，日常仍以水和無糖茶為主。
+- [少吃之後肚子反而變大？問題多半不在掉的那一點肌肉](https://couragehealthlab.com/articles/eating-less-bigger-belly.html): 1公斤肌肉一天約消耗13大卡，與脂肪只差約8大卡。少吃卻肚子變大，常見原因包括身體省電、壓力荷爾蒙與溜溜球循環，重點是吃夠、吃對。
+- [減脂吃太少又拚命運動，為什麼反而更難瘦？](https://couragehealthlab.com/articles/eating-too-little-fat-loss.html): 熱量缺口太大會讓代謝與日常活動量下降，蛋白質不足又流失肌肉，飢餓感還會變強。減脂不是吃越少越好。
+- [吃酵素真的能減脂嗎？肚子變平、排便順就是在燃脂？](https://couragehealthlab.com/articles/enzyme-supplements-weight-loss.html): 一般消化酵素主要幫助消化，沒有可靠證據能直接減少體脂；肚子變平、排便順不等於脂肪減少。少數特定成分如白腎豆萃取有小型研究，但效果溫和且不能套用到所有酵素產品。
+- [間歇性斷食會進入燃脂模式嗎？關鍵其實是熱量赤字](https://couragehealthlab.com/articles/fasting-calorie-deficit.html): 同熱量下限時進食與照常吃，12 週減重幾乎一樣；2025 年 BMJ 整合 99 篇研究也顯示斷食與一般少吃效果差不多。斷食是工具，不是燃脂開關。
+- [瘦下來後脂肪細胞會消失嗎？它只是變小了](https://couragehealthlab.com/articles/fat-cells-shrink-not-disappear.html): 成年後脂肪細胞數量大致固定，變瘦是每個細胞縮小而非消失；這也是維持習慣比快速減重更重要的原因。
+- [減掉的脂肪去哪了？大約84%是呼出去的](https://couragehealthlab.com/articles/fat-leaves-through-breath.html): 脂肪被分解後，碳主要變成二氧化碳從肺呼出，氫則形成水離開身體；理解這條路徑，就不會再以為脂肪是憑空消失。
+- [1 公斤脂肪真的比 1 公斤肌肉大 3 倍嗎？實際約 1.2 倍](https://couragehealthlab.com/articles/fat-vs-muscle-volume.html): 網路流傳圖把脂肪攤平、肌肉縮小，看起來差近3倍；用密度換算，1公斤脂肪約1110毫升、肌肉約940毫升，只差約1.2倍。
+- [你以為的食物過敏，可能根本不是過敏？](https://couragehealthlab.com/articles/food-allergy-perception.html): 美國4萬人調查顯示，近2成成人覺得自己食物過敏，真正符合過敏症狀的約1成。了解IgE與組織胺機制、海鮮交叉反應，以及為什麼不該自行戒掉一大堆食物。
+- [一直想到食物，是沒自制力嗎？什麼是「食物噪音」？](https://couragehealthlab.com/articles/food-noise.html): 剛吃飽卻一直惦記蛋糕、手搖飲，未必是意志力不足。2026年美國千人調查顯示，約五成至少偶爾出現食物噪音，約18%經常或總是如此；先觀察觸發情境，比責備自己更重要。
+- [新鮮食品真的比冷凍食品更營養嗎？關鍵在保存時間](https://couragehealthlab.com/articles/frozen-vs-fresh-food-nutrition.html): 不一定。研究發現部分冷凍蔬果的維生素 C 與新鮮相近甚至更高，但 β-胡蘿蔔素可能較低；重點是採收後放了多久、怎麼保存，而不是只看「新鮮」兩個字。
+- [聚餐越多反而瘦越快嗎？關鍵是把聚餐排進減脂節奏](https://couragehealthlab.com/articles/gathering-meals-weight-loss.html): 聚餐本身不會讓人自動變瘦；真正容易卡關的是聚餐前餓一整天、當下失控、事後懲罰性節食的循環。把聚餐納入節奏、事後回到日常，通常比完全禁止更容易長期維持。
+- [吃水潤餅真的能整場不用跑廁所嗎？肝醣與水分的真相](https://couragehealthlab.com/articles/glycogen-water-weight.html): 水潤餅被稱為演唱會「阻尿神器」，原理有一半是真的：每 1 克肝醣約綁住 3 克水。但一個餅最多留住約一杯水，少跑廁所多半是因為少喝飲料。
+- [腸道「胖菌」真的會讓你喝水都胖嗎？相關性不等於因果](https://couragehealthlab.com/articles/gut-microbiome-weight-gain.html): 腸道菌與體重有關聯，但「胖菌讓人喝水都胖」證據不足：著名的菌門比例在人類研究中不一致，益生菌也未被證實能減重。纖維與發酵食物值得吃，理由要講對。
+- [胰島素高時，身體真的幾乎不分解脂肪嗎？](https://couragehealthlab.com/articles/insulin-fat-storage.html): 進食後胰島素協助把糖送進細胞，身體偏向儲存；血糖長期忽高忽低，會讓一天中儲存的時間變多、分解脂肪的機會變少。
+- [日本人不常去健身房，肥胖率為什麼還是低？先看數字怎麼量](https://couragehealthlab.com/articles/japan-obesity-rate-lifestyle.html): 日本成人肥胖率在 OECD 實測資料中確實偏低，但「全球最瘦」太誇大；量測方式與 BMI 門檻不同，數字不能直接混比。真正值得學的是份量、環境與日常活動的設計。
+- [只吃垃圾食物，熱量赤字真的會瘦嗎？](https://couragehealthlab.com/articles/junk-food-calorie-deficit.html): 只吃垃圾食物、控制熱量，短期可能真的會瘦，但加工食品與腸道菌研究提醒：能長久維持的均衡飲食，才是減脂關鍵。崇銘老師整理研究重點與實際做法。
+- [生酮飲食真的瘦比較快嗎？多掉的1.49公斤是脂肪嗎？](https://couragehealthlab.com/articles/keto-diet-fat-loss.html): 2026年統合分析顯示，熱量安排相近時生酮組平均多減約1.49公斤；但研究多為短期、證據確定性低，蛋白質控制較嚴時差異不明確，多掉的體重也不等於全是脂肪。
+- [深夜忍不住開冰箱，是意志力薄弱嗎？](https://couragehealthlab.com/articles/late-night-snacking.html): 深夜想吃東西常來自白天吃太少、飲食不均衡、睡眠不足、無意識進食與情緒觸發，不只是意志力問題。先找出觸發點，再用暫停與預先準備應對。
+- [跑一場全馬燒掉兩三千大卡，為什麼人沒有越跑越小？](https://couragehealthlab.com/articles/marathon-calories-weight-loss.html): 70 公斤跑完全馬約燒 2,500～3,000 大卡，卻不等於直接少掉同等脂肪。跑步很省油、身體消耗有上限，還會把熱量省回來，整理研究重點與判讀方式。
+- [阻斷澱粉保健食品真的有用嗎？只擋一部分，不能抵銷整餐熱量](https://couragehealthlab.com/articles/starch-blocker-supplements.html): 阻斷澱粉產品不是完全沒用，但只擋下一部分澱粉分解或糖吸收；研究平均效果溫和，也可能脹氣、排氣或腹瀉。決定體重的仍是總熱量，服降血糖藥者使用前先問醫師。
+- [減脂期可以吃麥當勞嗎？怎麼點才不讓一餐熱量失控？](https://couragehealthlab.com/articles/mcdonalds-while-dieting.html): 減脂期偶爾吃麥當勞可以，關鍵在總量：主餐選一份、飲料換無糖、想吃薯條選小份。真正讓熱量失控的，通常是套餐升級、大薯、甜點與含糖飲料一路疊加。
+- [減重喝代餐是智商稅嗎？研究說關鍵在怎麼用](https://couragehealthlab.com/articles/meal-replacement-worth-it.html): 統合分析顯示含代餐計畫一年多減約1.44公斤，支持越強差距越大；但全代餐試驗不等於一杯代餐。判讀營養標示與使用方式才是關鍵。
+- [瘦了近 60 公斤，6 年後代謝為什麼還在低檔？](https://couragehealthlab.com/articles/metabolic-adaptation-after-weight-loss.html): 美國減重節目參賽者 6 年追蹤：平均胖回約 41 公斤，基礎代謝卻仍比減重前少約 700 大卡。激烈減重引發的代謝適應，可能維持很多年。
+- [年過 30 代謝就變差嗎？研究說 20 到 60 歲其實相對穩定](https://couragehealthlab.com/articles/metabolism-after-30.html): 2021 年 Science 研究分析 29 國 6,421 人，發現校正體型後，20–60 歲總能量消耗相對穩定，60 歲後才逐漸下降；30 歲後體重上升，更多與活動、睡眠、壓力與飲食環境改變有關。
+- [減脂不能喝牛奶嗎？重點是怎麼喝、喝多少](https://couragehealthlab.com/articles/milk-and-fat-loss.html): 統合分析顯示，有控制總熱量時，攝取乳製品的人體脂掉得較多、瘦體重流失較少。減脂不用戒牛奶，乳糖不耐也有替代選擇。
+- [牛奶血糖衝高降得快、燕麥奶降得慢，哪個比較好？](https://couragehealthlab.com/articles/milk-vs-oat-milk-blood-sugar.html): 看血糖曲線要看衝多高、高多久、會不會掉到起點以下。燕麥奶降得慢代表高血糖時間較長；只測一個人一次，誤差很大，不用急著下結論。
+- [增肌後，肌肉每天真的會多燒好幾百大卡嗎？](https://couragehealthlab.com/articles/muscle-burns-calories.html): 1 公斤肌肉休息時一天約燒 13 大卡，練 10 週多 1.4 公斤肌肉只多燒約 18 大卡。增肌不是吃零食的免死金牌，但對保住肌肉與血糖仍重要。
+- [1公斤肌肉一天只比脂肪多燒約8大卡，增肌能提升代謝嗎？](https://couragehealthlab.com/articles/muscle-vs-fat-metabolism.html): 1公斤肌肉休息時一天約燒13大卡，脂肪約4.5大卡，只差約8大卡。增肌的真正價值在保住肌肉與身形，而不是靠它躺著瘦。
+- [幾個月沒吃白飯，體脂為什麼還是不降？](https://couragehealthlab.com/articles/no-rice-body-fat-not-dropping.html): 戒掉白飯體脂卻不降，問題通常不在白飯本身。DIETFITS 試驗顯示低脂與低碳效果相近；白飯要節制份量與搭配，但不必完全戒掉。
+- [吃燕麥膽固醇反而變高？先檢查吃法、配料與燕麥奶](https://couragehealthlab.com/articles/oats-and-cholesterol.html): 研究多半支持燕麥 β-葡聚醣有助降低 LDL 膽固醇；數字沒變好常和份量不足、即食燕麥太甜、配料熱量太高或整體飲食有關，燕麥奶也不能直接等同一碗原味燕麥。
+- [每天吃12片Oreo讓壞膽固醇掉71%？先看這個n=1實驗](https://couragehealthlab.com/articles/oreo-ldl-cholesterol-experiment.html): 2024年Oreo實驗只有一位受試者，而且他原本吃極低碳生酮、LDL已衝到545；數字下降不能推論餅乾能降膽固醇。
+- [多囊性卵巢為什麼改名 PMOS？新名字想提醒什麼？](https://couragehealthlab.com/articles/pcos-renamed-pmos.html): 多囊性卵巢症候群（PCOS）經全球共識改名為多內分泌代謝性卵巢症候群（PMOS），強調它不只是卵巢問題。改名不改變診斷標準，也不能靠症狀自我診斷。
+- [月經不規律、痘痘多、體重下不來，是多囊嗎？先看症狀、別自我診斷](https://couragehealthlab.com/articles/pcos-symptoms-weight-gain.html): 多囊性卵巢症候群影響約 10–13% 育齡女性，但月經亂、長痘、體重卡關不能直接自我診斷；成人需符合三項中的兩項並排除其他原因，體重正常也可能發生。
+- [減脂先少吃就好嗎？為什麼要先檢查蛋白質吃夠了沒？](https://couragehealthlab.com/articles/protein-intake-fat-loss.html): 減脂不只是少吃：蛋白質較有飽足感、消化耗能較高，也能在熱量赤字時幫助保留肌肉。先做到每餐一份明確的蛋白質來源，比一味刪食物更容易長期執行。
+- [拉麵湯用湯匙喝，油脂真的比就碗喝多 7 倍嗎？](https://couragehealthlab.com/articles/ramen-soup-spoon-oil.html): 日本節目實驗顯示，喝一樣多的拉麵湯，湯匙約喝進 199 毫克油、就碗喝約 29 毫克。但換喝法只省十幾大卡，整碗喝光卻多 100 到 300 大卡。
+- [減脂要不要避開紅肉？關鍵是部位、加工與份量](https://couragehealthlab.com/articles/red-meat-and-fat-loss.html): 介入試驗統合分析未發現未加工紅肉對體重有顯著影響；加工紅肉則被 IARC 列為第一級致癌物。減脂選瘦部位、控份量即可。
+- [每天做仰臥起坐，小腹為什麼還在？局部減脂做不到的原因](https://couragehealthlab.com/articles/sit-ups-belly-fat.html): 仰臥起坐練的是腹肌，不是蓋在上面的脂肪。身體調動脂肪是全身一起的，想讓肚子變小要靠整體體脂下降。
+- [睡太少真的會變胖嗎？每晚少睡78分鐘，六週後發生什麼事？](https://couragehealthlab.com/articles/sleep-and-weight-loss.html): 2026年隨機交叉試驗合併分析發現，原本睡滿7小時的成人每晚少睡約78分鐘、持續六週，平均體重增加0.45公斤、腰圍增加0.52公分，久坐時間也變長，睡眠值得列入減脂檢查清單。
+- [吃完午餐就想睡，是暈碳還是生理時鐘？](https://couragehealthlab.com/articles/sleepy-after-lunch.html): 飯後想睡通常是下午生理低潮、血糖起伏與吃太飽共同作用，不必因此戒掉碳水；反覆嚴重嗜睡合併其他症狀則應檢查。
+- [豆漿喝太多真的會脂肪肝嗎？先看人體研究怎麼說](https://couragehealthlab.com/articles/soy-milk-fatty-liver.html): 目前沒有充分人體證據顯示正常飲用無糖豆漿會造成脂肪肝；研究甚至觀察到黃豆製品攝取較多者脂肪肝盛行較低，但這不等於豆漿能治療脂肪肝。
+- [吃辣能燃脂嗎？一天約多燒58大卡，一湯匙辣油就吃回來](https://couragehealthlab.com/articles/spicy-food-calorie-burn.html): 辣椒素確實會讓代謝上升一點，但統合分析顯示一天平均只多約58大卡。一湯匙油約120大卡，辣料理又常讓人多配飯、多喝飲料。
+- [吃辣會讓身體發炎嗎？真正的火種常在辣菜旁邊](https://couragehealthlab.com/articles/spicy-food-inflammation.html): 辣椒素造成的是腸胃局部刺激，和全身慢性發炎不同。真正讓身體悶燒的，常是辣油、炸物、白飯、啤酒與含糖飲料堆出的內臟脂肪。
+- [壓力大想吃甜的，吃完為什麼沒有比較開心？](https://couragehealthlab.com/articles/stress-craving-sweets.html): 壓力會讓大腦特別想吃高糖高油食物，但研究顯示療癒食物未必真的療癒；先暫停幾分鐘，再決定要不要吃。
+- [流汗越多瘦越快嗎？運動後體重變輕，掉的是脂肪還是水分？](https://couragehealthlab.com/articles/sweating-more-lose-weight.html): 流汗是身體散熱的方式，不等於燃燒脂肪；運動後體重立刻變輕，多半是水分流失，補水後就會回來。判斷減脂進展，看 7 到 14 天體重趨勢與腰圍，比看汗量可靠。
+- [三酸甘油脂和膽固醇都紅字，降的方法一樣嗎？](https://couragehealthlab.com/articles/triglycerides-vs-cholesterol.html): 三酸甘油脂像燃料、膽固醇像建材，來源與調整重點不同；健檢紅字要分開看，也不能取代醫師判讀。
+- [先吃菜再吃飯，血糖比較穩就會瘦嗎？](https://couragehealthlab.com/articles/vegetables-first-blood-sugar.html): 先吃菜與肉、最後吃澱粉，飯後血糖可比先吃澱粉低三成多；但同一個便當換順序熱量一卡都沒少。吃飯順序是加分，不是減脂主角。
+- [肚子捏不起來、摸起來硬硬的，要注意內臟脂肪嗎？](https://couragehealthlab.com/articles/visceral-fat-hard-belly.html): 肚子硬圓、捏不起來，可能和內臟脂肪有關，但不能只靠手感診斷。崇銘老師整理自我檢查方法、腰圍標準與實際調整做法。
+- [一樣是 B 群，為什麼有的算保健食品、有的算藥品？](https://couragehealthlab.com/articles/vitamin-b-food-or-drug.html): B 群放在保健食品區或藥品區，分界看成分、劑量與宣稱。水溶性不代表越多越好，B6 長期過量可能造成手腳刺痛、麻木，買之前先看標示並加總劑量。
+- [飯前走還是飯後走比較好？空腹燃脂與餐後血糖要分開看](https://couragehealthlab.com/articles/walk-before-or-after-meals.html): 空腹走路當下燃燒的脂肪比例較高，但不等於長期減脂較多；飯後盡快輕走，則對壓低餐後血糖有較直接的證據。選哪個，先看你的目標與身體狀況。
+- [體重掉了褲子卻一樣緊？先看掉的是水、肌肉還是脂肪](https://couragehealthlab.com/articles/weight-down-pants-tight.html): 體重下降不等於脂肪減少：初期掉的常是肝醣與水分，只靠少吃也可能流失肌肉。用蛋白質、肌力訓練與腰圍追蹤，判讀才準確。
+- [體重一直掉，就代表減脂減得很好嗎？](https://couragehealthlab.com/articles/weight-loss-speed-meaning.html): 體重下降不代表只減到脂肪，也可能包含水分、肝糖與肌肉。好的減脂應同時看體態、腰圍、力量與生活狀態，並用足夠蛋白質、阻力訓練與不過度激烈的熱量赤字，盡量保留肌肉。
+- [吃得差不多，體脂為什麼比別人高？抗性澱粉研究能解釋多少？](https://couragehealthlab.com/articles/why-body-fat-higher-than-others.html): 2024 年 Nature Metabolism 試驗中，37 名過重或肥胖成人每天攝取 40 克抗性澱粉補充品 8 週，平均減重 2.8 公斤；但這不等於吃冰過的飯就能複製效果，日常食物的抗性澱粉量少得多。

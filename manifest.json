@@ -1,0 +1,2157 @@
+{
+  "project": "couragehealthlab",
+  "deployment_id": "4F6kNEhDsWpfgfpfBaEiUQsi7dAm",
+  "source": "https://vercel.com/hsu-chung-ming-s-projects/couragehealthlab/4F6kNEhDsWpfgfpfBaEiUQsi7dAm/source",
+  "capture_date": "2026-12-14 Asia/Taipei",
+  "expected_files": 306,
+  "saved_files": 222,
+  "missing_files": 84,
+  "method": {
+    "text": "Vercel deployment Source viewer Copy control, checked against displayed source lines and HTML/JSON format; no server-side digest accessible.",
+    "media": "Original public asset URL downloaded in browser, PIL verified images; segment downloads checked non-empty. No server-side digest accessible."
+  },
+  "files": [
+    {
+      "path": "404.html",
+      "status": "saved",
+      "bytes": 3565,
+      "sha256": "cb79b7b96113802ac74d074b6404553813ff42a275dcce1ef13eb90ab5445cb2",
+      "note": null
+    },
+    {
+      "path": "about.html",
+      "status": "saved",
+      "bytes": 17325,
+      "sha256": "4236ba60ae0c27afa05ac88c0f5e78d9b9207e04a14371f52e5f17401d27cbc1",
+      "note": null
+    },
+    {
+      "path": "ai-health.html",
+      "status": "saved",
+      "bytes": 21838,
+      "sha256": "8d5281d440560a85c904c8ce1c24f0d28e286f9f8d2238914103b2e4b0ecb9dc",
+      "note": null
+    },
+    {
+      "path": "articles/7700-calories-one-kg-fat.html",
+      "status": "saved",
+      "bytes": 13481,
+      "sha256": "5dbcdb09ceaebe3ac35f7a33886878d679c9c254fdb1e5f6c900bff031d99bb6",
+      "note": null
+    },
+    {
+      "path": "articles/alcohol-flush-health-risk.html",
+      "status": "saved",
+      "bytes": 15129,
+      "sha256": "263d88e86bc344d6e44da493bfe70539ec6156032b42b12e3224cde772eb1396",
+      "note": null
+    },
+    {
+      "path": "articles/big-eater-weight-next-day.html",
+      "status": "saved",
+      "bytes": 13967,
+      "sha256": "37c8021b973d3bfbcbac50dafd141fe5418d17e5711ac9fc819fa0a90515f2df",
+      "note": null
+    },
+    {
+      "path": "articles/body-fat-scale-age-setting.html",
+      "status": "saved",
+      "bytes": 14461,
+      "sha256": "924844f2a406c56bc00829ae61d63c237e7ac722181dd09d46e4a4e7774617ac",
+      "note": null
+    },
+    {
+      "path": "articles/body-fat-scale.html",
+      "status": "saved",
+      "bytes": 13371,
+      "sha256": "661f9e4c78d668463db2a693558a3b54d58da1c65b85676d40ab777a9da13607",
+      "note": null
+    },
+    {
+      "path": "articles/body-fat-too-low-risks.html",
+      "status": "saved",
+      "bytes": 14518,
+      "sha256": "796e8e75c22e9bab99bf603ac3b2113d952def6d623f601891642865376a40e8",
+      "note": null
+    },
+    {
+      "path": "articles/breakfast-starch-comparison.html",
+      "status": "saved",
+      "bytes": 13241,
+      "sha256": "096b76234f6b32fdc14d572115ac5ed07b061f32683b94ac745a8f8dc14107b8",
+      "note": null
+    },
+    {
+      "path": "articles/bubble-tea-sugar.html",
+      "status": "saved",
+      "bytes": 13343,
+      "sha256": "bf475c4c0b3a56da6f2d0c6b3a1c4a40f141fc0cc6ede8ab0ed1775982c27ee4",
+      "note": null
+    },
+    {
+      "path": "articles/calorie-calculation-weight-times-26.html",
+      "status": "saved",
+      "bytes": 13955,
+      "sha256": "9b8709bb13d9d527e1bc67837378634d22462febe7c3b75c644e0fece81b7d70",
+      "note": null
+    },
+    {
+      "path": "articles/calorie-deficit-not-losing-weight.html",
+      "status": "saved",
+      "bytes": 14166,
+      "sha256": "6abd12be85f61f5b1affcbfba1165c26f71e6d81f984bf5f9052ca2912e56d68",
+      "note": null
+    },
+    {
+      "path": "articles/can-you-eat-noodles.html",
+      "status": "saved",
+      "bytes": 12852,
+      "sha256": "16a3a0475ea446119144c91c8a21c63080df9408fffc681edf23c08ffb6fe04f",
+      "note": null
+    },
+    {
+      "path": "articles/category-body-signals.html",
+      "status": "saved",
+      "bytes": 29654,
+      "sha256": "f4bcbb51c66ad8e06196dca3af0b51a42fac7c7e8fa2f2e14e641ce93113568d",
+      "note": null
+    },
+    {
+      "path": "articles/category-eating-out.html",
+      "status": "saved",
+      "bytes": 27978,
+      "sha256": "be21f02dbb4b4259a57daf31c957069f86b38293c74d59e170339d5d7be71819",
+      "note": null
+    },
+    {
+      "path": "articles/category-fat-loss-principles.html",
+      "status": "saved",
+      "bytes": 36296,
+      "sha256": "cbd799abb5ea8e876411e3ff3310c518548e0763a586ecc42e055adfff60e848",
+      "note": null
+    },
+    {
+      "path": "articles/category-numbers.html",
+      "status": "saved",
+      "bytes": 30059,
+      "sha256": "79e78125f468368b1f766fd1e7e4bebdb77818829e36660ee9269016324ca5bb",
+      "note": null
+    },
+    {
+      "path": "articles/coffee-green-tea-fat-burning.html",
+      "status": "saved",
+      "bytes": 14671,
+      "sha256": "1dd161d27b35afe659fb807d049c977ff03327224d98f2db6b0bc852f8b805d0",
+      "note": null
+    },
+    {
+      "path": "articles/cold-shower-brown-fat.html",
+      "status": "saved",
+      "bytes": 13528,
+      "sha256": "5215183230beb32a93800c6fb22565c4c6f96e201565c29a68bea4e8d93e33fb",
+      "note": null
+    },
+    {
+      "path": "articles/cold-vs-warm-water-weight-loss.html",
+      "status": "saved",
+      "bytes": 13734,
+      "sha256": "4b6c8048895c7e97d80e506f875304de3b5dfe54f00327be5e225ccc78898cac",
+      "note": null
+    },
+    {
+      "path": "articles/convenience-store-chicken-phosphate.html",
+      "status": "saved",
+      "bytes": 13274,
+      "sha256": "7ceb797c4fe6b0049530ff00cb5ef939d4b333f8a77ce8dd833380c984ac29c4",
+      "note": null
+    },
+    {
+      "path": "articles/convenience-store-high-protein.html",
+      "status": "saved",
+      "bytes": 14586,
+      "sha256": "cd8b86218387a93666bf866cd35e4e4e300b181e1b3aa2090a3b0c39dcf2500c",
+      "note": null
+    },
+    {
+      "path": "articles/cpb-diet-chicken-potato-broccoli.html",
+      "status": "saved",
+      "bytes": 14142,
+      "sha256": "1a274ca3697f0ccd48c7f0ab567b13c7758d519c5c2253f01f5a045f96d00574",
+      "note": null
+    },
+    {
+      "path": "articles/crab-stick-plastic-wrap-hotpot.html",
+      "status": "saved",
+      "bytes": 13547,
+      "sha256": "fc8d5418080eaa5a7c3cf60333154e4727d79d597989838bd3e2df9d6d7eed64",
+      "note": null
+    },
+    {
+      "path": "articles/cravings-during-dieting.html",
+      "status": "saved",
+      "bytes": 14124,
+      "sha256": "c243a3380317a3c77237be4addd4afd99ef0b0c58b6dae0064369024ce32d0c1",
+      "note": null
+    },
+    {
+      "path": "articles/daily-bowel-movement-weight-loss.html",
+      "status": "saved",
+      "bytes": 13871,
+      "sha256": "9ad533f22866ba6b87da9f6205edb120cd1560b71f680869fe9a2083a8f9367c",
+      "note": null
+    },
+    {
+      "path": "articles/diet-soda-cancer-risk.html",
+      "status": "saved",
+      "bytes": 14024,
+      "sha256": "f28bb64d2cae25a214e1a640c4f3a1eff714facb2da71af1ff0e840e00264c52",
+      "note": null
+    },
+    {
+      "path": "articles/eating-less-bigger-belly.html",
+      "status": "saved",
+      "bytes": 13916,
+      "sha256": "c46a10de1ef429543c7a2f693025e9cc605ac50b4a511a933cf2b01aa8c0defc",
+      "note": null
+    },
+    {
+      "path": "articles/eating-too-little-fat-loss.html",
+      "status": "saved",
+      "bytes": 13464,
+      "sha256": "6c6758df77c7093c8cd201d4719e4f419f7bb9109e96d83af0924e90c1952bbf",
+      "note": null
+    },
+    {
+      "path": "articles/enzyme-supplements-weight-loss.html",
+      "status": "saved",
+      "bytes": 14214,
+      "sha256": "988e185cb0a47c02c64781f25c3be98b6866a7ea817d5a1c9ae7e25fc5c398ce",
+      "note": null
+    },
+    {
+      "path": "articles/fasting-calorie-deficit.html",
+      "status": "saved",
+      "bytes": 14048,
+      "sha256": "3a4abf1d7c16291adb51709751dd7fabab214e1fac53336788e1996b52b7a045",
+      "note": null
+    },
+    {
+      "path": "articles/fat-cells-shrink-not-disappear.html",
+      "status": "saved",
+      "bytes": 13265,
+      "sha256": "27c448b5411e0b97ed1a1dcb2635029d3a268dab35b4996bba2621b1f8436bba",
+      "note": null
+    },
+    {
+      "path": "articles/fat-leaves-through-breath.html",
+      "status": "saved",
+      "bytes": 13615,
+      "sha256": "37131cda7e6981f490c103e98cf5da1cbd102864b82b6043203b98fb5f0d6cf9",
+      "note": null
+    },
+    {
+      "path": "articles/fat-vs-muscle-volume.html",
+      "status": "saved",
+      "bytes": 13620,
+      "sha256": "8eeef82439f27c073bf93510e4e89a9a550b40d9b44c18d6e850a38d3041c602",
+      "note": null
+    },
+    {
+      "path": "articles/food-allergy-perception.html",
+      "status": "saved",
+      "bytes": 14033,
+      "sha256": "cfc829428f8478329171caab6be0a7fea652922d659da0441f12c85f8f1406a0",
+      "note": null
+    },
+    {
+      "path": "articles/food-noise.html",
+      "status": "saved",
+      "bytes": 13752,
+      "sha256": "f93b115979f7f7a5c2eaafa36e30cace89964bb305fa25323ee30ab2b4a8f485",
+      "note": null
+    },
+    {
+      "path": "articles/frozen-vs-fresh-food-nutrition.html",
+      "status": "saved",
+      "bytes": 13490,
+      "sha256": "ade107674bdb4c97805a0d937ba88600a892aa843c04f228e3fe7a8081d39e38",
+      "note": null
+    },
+    {
+      "path": "articles/gathering-meals-weight-loss.html",
+      "status": "saved",
+      "bytes": 14310,
+      "sha256": "488cca9839c65705afaf2567ea8b86dc937380b690df264636c57423b486c9cb",
+      "note": null
+    },
+    {
+      "path": "articles/glycogen-water-weight.html",
+      "status": "saved",
+      "bytes": 13865,
+      "sha256": "067a099c14d3ee2a7c1c339c804e2b3b3c6b6e971b1c0132693f406060ae71c3",
+      "note": null
+    },
+    {
+      "path": "articles/gut-microbiome-weight-gain.html",
+      "status": "saved",
+      "bytes": 14048,
+      "sha256": "ab5ac77bcc2101db47f6fc6dc6ddf8273e3080ec9b99709b19d837512908bc62",
+      "note": null
+    },
+    {
+      "path": "articles/index.html",
+      "status": "saved",
+      "bytes": 97924,
+      "sha256": "3719e64498b4c7bd1a1b37acab8c9bfd2c7ffb2aec8869829f625511176666b8",
+      "note": null
+    },
+    {
+      "path": "articles/insulin-fat-storage.html",
+      "status": "saved",
+      "bytes": 13485,
+      "sha256": "26281aa23757eaf6d752eae27fa6eaf83d3d809e40d5458d45739b1404edd458",
+      "note": null
+    },
+    {
+      "path": "articles/japan-obesity-rate-lifestyle.html",
+      "status": "saved",
+      "bytes": 15081,
+      "sha256": "e2c9391ca41eeb679a1008b972016442daedc25f9141afa065b42bd7166ad49b",
+      "note": null
+    },
+    {
+      "path": "articles/junk-food-calorie-deficit.html",
+      "status": "saved",
+      "bytes": 13915,
+      "sha256": "c74e68837f1f01dc132247059c9f3eff8188c375ae92e02d2412e68c45f0311c",
+      "note": null
+    },
+    {
+      "path": "articles/keto-diet-fat-loss.html",
+      "status": "saved",
+      "bytes": 13622,
+      "sha256": "43d50204e5411bab1af5c54704b605d4f4e593fd76ec6fa88d1e75ab23b01d45",
+      "note": null
+    },
+    {
+      "path": "articles/late-night-snacking.html",
+      "status": "saved",
+      "bytes": 13889,
+      "sha256": "8bfcdccac3786559d91ca51c02f0e2f91325bc4cd499254d2810998c82d20bdc",
+      "note": null
+    },
+    {
+      "path": "articles/marathon-calories-weight-loss.html",
+      "status": "saved",
+      "bytes": 14856,
+      "sha256": "9ebf01b215d7a39e9900981a01dd87aec3267fddfc16999699bafb8174a2da2e",
+      "note": null
+    },
+    {
+      "path": "articles/mcdonalds-while-dieting.html",
+      "status": "saved",
+      "bytes": 13876,
+      "sha256": "32335980ff2c553de185a13023f4e83121d42a6b433c4cd133217b95aaedab6e",
+      "note": null
+    },
+    {
+      "path": "articles/meal-replacement-worth-it.html",
+      "status": "saved",
+      "bytes": 13229,
+      "sha256": "41ecdd6e1a3f5f5e8ad20d9dba4ffc4565b7132de337a2d5f9949d62827fcbc6",
+      "note": null
+    },
+    {
+      "path": "articles/metabolic-adaptation-after-weight-loss.html",
+      "status": "saved",
+      "bytes": 13655,
+      "sha256": "d2e1d461cb797d95d15707c24c16352be7dbf31c4066fb097bdb448c1a32ddaa",
+      "note": null
+    },
+    {
+      "path": "articles/metabolism-after-30.html",
+      "status": "saved",
+      "bytes": 13839,
+      "sha256": "857dcadb4167889892e27407d5d67cf32c17cdb366bc2f27832f0e76b5f31f9f",
+      "note": null
+    },
+    {
+      "path": "articles/milk-and-fat-loss.html",
+      "status": "saved",
+      "bytes": 13737,
+      "sha256": "4e63e6c23d7f0bd5034c1b11296fe8c8050a39543a51824179090ec8e724a712",
+      "note": null
+    },
+    {
+      "path": "articles/milk-vs-oat-milk-blood-sugar.html",
+      "status": "saved",
+      "bytes": 13804,
+      "sha256": "03a929a34514264c8f0a05fc89f571547a730864173e01f8ec992a1c4b12638e",
+      "note": null
+    },
+    {
+      "path": "articles/muscle-burns-calories.html",
+      "status": "saved",
+      "bytes": 13995,
+      "sha256": "ffb4f346879ceb54b924e9ac5d26ec04e71caeaa88720225cd6e40540398ef1e",
+      "note": null
+    },
+    {
+      "path": "articles/muscle-vs-fat-metabolism.html",
+      "status": "saved",
+      "bytes": 13552,
+      "sha256": "37567547f7d3c36252eacb7d39d12e5c608aa75b80d3ba153cba9d8ad2ba947d",
+      "note": null
+    },
+    {
+      "path": "articles/no-rice-body-fat-not-dropping.html",
+      "status": "saved",
+      "bytes": 13947,
+      "sha256": "488a009fb3611470671920940ad0cd70ed600c9e7f9ce3ab10e2e5457c8e9edf",
+      "note": null
+    },
+    {
+      "path": "articles/oats-and-cholesterol.html",
+      "status": "saved",
+      "bytes": 12741,
+      "sha256": "ab6bd95d24d99facbe8c41cda9af8ec4348a8ded86ce902fb873d1d75bf38ebe",
+      "note": null
+    },
+    {
+      "path": "articles/oreo-ldl-cholesterol-experiment.html",
+      "status": "saved",
+      "bytes": 13724,
+      "sha256": "043374870462b4346d711693542fe5efe44333cc57d7f079b1992a69c75f2d21",
+      "note": null
+    },
+    {
+      "path": "articles/pcos-renamed-pmos.html",
+      "status": "saved",
+      "bytes": 14303,
+      "sha256": "bc2e2fa9a702ffadf28fc2dfbe96cf7f9f4372ed931f990b5e99ddd0aec10115",
+      "note": null
+    },
+    {
+      "path": "articles/pcos-symptoms-weight-gain.html",
+      "status": "saved",
+      "bytes": 15896,
+      "sha256": "4f0d635e5647abff342858a9bfe0d85dbd1732bfb77bf12ac57231c156e78f6d",
+      "note": null
+    },
+    {
+      "path": "articles/protein-intake-fat-loss.html",
+      "status": "saved",
+      "bytes": 14090,
+      "sha256": "6e1d736201d9719c72c4c271c84f37bb8d85243afe2b616029607e3f978eed15",
+      "note": null
+    },
+    {
+      "path": "articles/ramen-soup-spoon-oil.html",
+      "status": "saved",
+      "bytes": 13483,
+      "sha256": "e3457649105e4bc35bf567f1fe1a61face61333f3f06da7f2c0a549c2b3e9f8f",
+      "note": null
+    },
+    {
+      "path": "articles/red-meat-and-fat-loss.html",
+      "status": "saved",
+      "bytes": 13069,
+      "sha256": "ae85711a39f99a145d98c395e39da1985f39006099132af1b49b3224ddaa9d95",
+      "note": null
+    },
+    {
+      "path": "articles/sit-ups-belly-fat.html",
+      "status": "saved",
+      "bytes": 13274,
+      "sha256": "9f259a8c391bf3ab7abb4251595be8e449152ad331f8b8fd148ff5dc507bbc44",
+      "note": null
+    },
+    {
+      "path": "articles/sleep-and-weight-loss.html",
+      "status": "saved",
+      "bytes": 13597,
+      "sha256": "c924ad3803a6cabcdbf5590de9282bcc06c168e7b3d69520421f02c02a7ee360",
+      "note": null
+    },
+    {
+      "path": "articles/sleepy-after-lunch.html",
+      "status": "saved",
+      "bytes": 13174,
+      "sha256": "cc0858389105c472ebf163f4cf63d717645162b9354d8a2801e34d49dc4c7c0c",
+      "note": null
+    },
+    {
+      "path": "articles/soy-milk-fatty-liver.html",
+      "status": "saved",
+      "bytes": 12556,
+      "sha256": "0ff1a2c8c72ff634b78a0d02e3fc5d364ead994ec1ea2ae971dac0bf9e1a9683",
+      "note": null
+    },
+    {
+      "path": "articles/spicy-food-calorie-burn.html",
+      "status": "saved",
+      "bytes": 13527,
+      "sha256": "1dafc5d011ba440ad3269295498ff86663dc07d2c45aadf6634f5957bd94223a",
+      "note": null
+    },
+    {
+      "path": "articles/spicy-food-inflammation.html",
+      "status": "saved",
+      "bytes": 13537,
+      "sha256": "b6f303c32df6a3612774e32fd965747dbe0182ffe6e9043bea87f1f022b9d29e",
+      "note": null
+    },
+    {
+      "path": "articles/starch-blocker-supplements.html",
+      "status": "saved",
+      "bytes": 14738,
+      "sha256": "3f6651c3c005565b3e8e1df0ba63fcfb14d4134996b591166954417b17699e4d",
+      "note": null
+    },
+    {
+      "path": "articles/stress-craving-sweets.html",
+      "status": "saved",
+      "bytes": 13487,
+      "sha256": "dd861143a9b9418a8fbdacb734c635aa37cea1e03793ff0618d8db406fae850f",
+      "note": null
+    },
+    {
+      "path": "articles/sweating-more-lose-weight.html",
+      "status": "saved",
+      "bytes": 14035,
+      "sha256": "ff2eaf48f34313429f0b8d6a0e53889147cc7d613fe6fd4c78e786531b4e3107",
+      "note": null
+    },
+    {
+      "path": "articles/triglycerides-vs-cholesterol.html",
+      "status": "saved",
+      "bytes": 13806,
+      "sha256": "44015f778927facae590883cbf36d18719b22667102152c1052dfc0b24709049",
+      "note": null
+    },
+    {
+      "path": "articles/vegetables-first-blood-sugar.html",
+      "status": "saved",
+      "bytes": 13642,
+      "sha256": "beef44ffd4b93c25b81882fe9958643fe1139451863635e96de66df6deb63d97",
+      "note": null
+    },
+    {
+      "path": "articles/visceral-fat-hard-belly.html",
+      "status": "saved",
+      "bytes": 13941,
+      "sha256": "839a2f9dc6f05993c4a350f9e4628728644ecbd08d7a22313b2780ac9fd913b3",
+      "note": null
+    },
+    {
+      "path": "articles/vitamin-b-food-or-drug.html",
+      "status": "saved",
+      "bytes": 14374,
+      "sha256": "2937df78e88a661013b46e820d472d96f2228dd2c6d52e2fb66c18e07680295e",
+      "note": null
+    },
+    {
+      "path": "articles/walk-before-or-after-meals.html",
+      "status": "saved",
+      "bytes": 13713,
+      "sha256": "2aebb4f9f9d91405a979c4770d74ab4b1b500b78c90d60dd482f2220222a6128",
+      "note": null
+    },
+    {
+      "path": "articles/weight-down-pants-tight.html",
+      "status": "saved",
+      "bytes": 13806,
+      "sha256": "2ccf59c486c84da5d512eb4564dc64688b0f1960ca8e39a5c63768d1cf68f462",
+      "note": null
+    },
+    {
+      "path": "articles/weight-loss-speed-meaning.html",
+      "status": "saved",
+      "bytes": 13305,
+      "sha256": "7207bc9ed03965588122d5020461ca120fa4349f7255a79037fbc4ce9264223b",
+      "note": null
+    },
+    {
+      "path": "articles/why-body-fat-higher-than-others.html",
+      "status": "saved",
+      "bytes": 14750,
+      "sha256": "652449071663dbd5483d802bc9dfd1ecd662312a57c82d2570f47d7c0dc580b4",
+      "note": null
+    },
+    {
+      "path": "assets/analytics.js",
+      "status": "saved",
+      "bytes": 2504,
+      "sha256": "e0d3c8f324a0d32b7522feb97f53df3da4328396f524faacdb81747739915c95",
+      "note": null
+    },
+    {
+      "path": "assets/articles.js",
+      "status": "saved",
+      "bytes": 4719,
+      "sha256": "d196c9d61e0db29e367e4eaddcb94d01b0731d671fb029ba8bb8c5e0f6834e89",
+      "note": null
+    },
+    {
+      "path": "assets/articles/7700-calories-one-kg-fat.jpg",
+      "status": "saved",
+      "bytes": 43290,
+      "sha256": "319c2a12a92883be81cc381fe5f997657afcdf00ae03ba67fe7a968708dee9a6",
+      "note": null
+    },
+    {
+      "path": "assets/articles/alcohol-flush-health-risk.jpg",
+      "status": "saved",
+      "bytes": 50517,
+      "sha256": "feaaae2b1e6d8cf6965aaccc7e3cde40c24bbaa47a20e1f1f571a3c66f2a1d2d",
+      "note": null
+    },
+    {
+      "path": "assets/articles/big-eater-weight-next-day.jpg",
+      "status": "saved",
+      "bytes": 79742,
+      "sha256": "96ad33c144ba07e5812395a4dea4295be787201f71bc2f4afa95f8372edd8e51",
+      "note": null
+    },
+    {
+      "path": "assets/articles/body-fat-scale-age-setting.jpg",
+      "status": "saved",
+      "bytes": 48435,
+      "sha256": "4c1731e792f84b0657c29c9ba80f8b6489efb2854b02d6d51fc0e30eb785443c",
+      "note": null
+    },
+    {
+      "path": "assets/articles/body-fat-scale.jpg",
+      "status": "saved",
+      "bytes": 44689,
+      "sha256": "57ef11d531707ca72272eb6f17a09b9ee9226369a33cea0bb71df13e953f4422",
+      "note": null
+    },
+    {
+      "path": "assets/articles/body-fat-too-low-risks.jpg",
+      "status": "saved",
+      "bytes": 36258,
+      "sha256": "c703b3f88571fb19bf48cf18f0240b9c177dcd65e9dfe13dd62a7ff9975aa87b",
+      "note": null
+    },
+    {
+      "path": "assets/articles/breakfast-starch-comparison.jpg",
+      "status": "saved",
+      "bytes": 37845,
+      "sha256": "62cc97ac75c33576dc3bce0dfd493a29cc166883610fd523b02df53664ae5f99",
+      "note": null
+    },
+    {
+      "path": "assets/articles/bubble-tea-sugar.jpg",
+      "status": "saved",
+      "bytes": 40764,
+      "sha256": "620ba53c31bfc5178096cf3926bbc9214e9c82b1caa9b83393caeb6f176165c2",
+      "note": null
+    },
+    {
+      "path": "assets/articles/calorie-calculation-weight-times-26.jpg",
+      "status": "saved",
+      "bytes": 43534,
+      "sha256": "d415707d9091f025c25b8f907b3eb2854400dae2223d1b44e2252272f00a304c",
+      "note": null
+    },
+    {
+      "path": "assets/articles/calorie-deficit-not-losing-weight.jpg",
+      "status": "saved",
+      "bytes": 49885,
+      "sha256": "a8b42cd5020fdbb52888024bef4e19df8115289d3830a0ba095617574326ddaf",
+      "note": null
+    },
+    {
+      "path": "assets/articles/can-you-eat-noodles.jpg",
+      "status": "saved",
+      "bytes": 82751,
+      "sha256": "bc49cb4048f95c11625b5cb2672841daf45758d8edb131b5df1834f3e85d861f",
+      "note": null
+    },
+    {
+      "path": "assets/articles/coffee-green-tea-fat-burning.jpg",
+      "status": "saved",
+      "bytes": 58681,
+      "sha256": "136aa565ecf5984b593dc90df2fc71c7f4453e90066927f2167ae6920123d6e8",
+      "note": null
+    },
+    {
+      "path": "assets/articles/cold-shower-brown-fat.jpg",
+      "status": "saved",
+      "bytes": 89834,
+      "sha256": "45b88530970b7aca7ca7e2db0cb3dae3c36411486e751842b8c33b8fb4da2bbc",
+      "note": null
+    },
+    {
+      "path": "assets/articles/cold-vs-warm-water-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 51682,
+      "sha256": "b64867d56ba9b5f2e45f6fdb808ca9012435e60adfe8f68fc937c17e1cd9a17a",
+      "note": null
+    },
+    {
+      "path": "assets/articles/convenience-store-chicken-phosphate.jpg",
+      "status": "saved",
+      "bytes": 30569,
+      "sha256": "67f3b1bb6f44820ba98444e59987745857d17eed5edd65a7a1218c082a4f3a47",
+      "note": null
+    },
+    {
+      "path": "assets/articles/convenience-store-high-protein.jpg",
+      "status": "saved",
+      "bytes": 57104,
+      "sha256": "41abc3fa48ef827a5df9377742a16d8790fac894f01e9d47a78bf62cf2c5944f",
+      "note": null
+    },
+    {
+      "path": "assets/articles/cpb-diet-chicken-potato-broccoli.jpg",
+      "status": "saved",
+      "bytes": 41207,
+      "sha256": "e5c8e3a51c278892b675a7f9177cf7f08f03e0e5b0f9807b108ef9e4bb4e6652",
+      "note": null
+    },
+    {
+      "path": "assets/articles/crab-stick-plastic-wrap-hotpot.jpg",
+      "status": "saved",
+      "bytes": 63680,
+      "sha256": "2dd9af642259cef30184bec66d5f3a39e7162e7cdbaf50a82ffd311c5994e353",
+      "note": null
+    },
+    {
+      "path": "assets/articles/cravings-during-dieting.jpg",
+      "status": "saved",
+      "bytes": 39609,
+      "sha256": "f665fdeacb5586051c09cc372fc85bdd7519cf4d84a6ddd537bd585b3739d11f",
+      "note": null
+    },
+    {
+      "path": "assets/articles/daily-bowel-movement-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 46530,
+      "sha256": "f9421b38a41ded7ea14f414b1519813a380106b101d70da2a5f3288e544d71e2",
+      "note": null
+    },
+    {
+      "path": "assets/articles/diet-soda-cancer-risk.jpg",
+      "status": "saved",
+      "bytes": 45025,
+      "sha256": "4306f4f64d1e7e83e25620e67032e393efaf680f4e55ee14aee6056d70c928a5",
+      "note": null
+    },
+    {
+      "path": "assets/articles/eating-less-bigger-belly.jpg",
+      "status": "saved",
+      "bytes": 31715,
+      "sha256": "2bc1c05b0f317f075eea4782059dc4b000d9dd5bac596b313259bfff91add85e",
+      "note": null
+    },
+    {
+      "path": "assets/articles/eating-too-little-fat-loss.jpg",
+      "status": "saved",
+      "bytes": 32958,
+      "sha256": "315e7dcc30c6da927f65efb5f968b25fd7331720ee9e275efeab5f47b90d1b79",
+      "note": null
+    },
+    {
+      "path": "assets/articles/enzyme-supplements-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 19370,
+      "sha256": "a751998e3947c7efb3f0191cb144a981fddc4e0cb5d7a927f5bf76938d060bf5",
+      "note": null
+    },
+    {
+      "path": "assets/articles/fasting-calorie-deficit.jpg",
+      "status": "saved",
+      "bytes": 27481,
+      "sha256": "f52b2a7fb01c1650f98c5a54a425e2b26963f98bbb75a23e414115e6b3ff77cb",
+      "note": null
+    },
+    {
+      "path": "assets/articles/fat-cells-shrink-not-disappear.jpg",
+      "status": "saved",
+      "bytes": 19894,
+      "sha256": "b4ffcb5dfbb96660770217a3e600fb4a65a794ae8f27e241bff9c7acbcad11a4",
+      "note": null
+    },
+    {
+      "path": "assets/articles/fat-leaves-through-breath.jpg",
+      "status": "saved",
+      "bytes": 46053,
+      "sha256": "977d9574f911271d597e7270c74985dc9952c7fe2c12cdc0f7b417c0b902360f",
+      "note": null
+    },
+    {
+      "path": "assets/articles/fat-vs-muscle-volume.jpg",
+      "status": "saved",
+      "bytes": 57028,
+      "sha256": "f42aa80c69e1e508e82ed5df1e87c78c7a18d733aab1fd1c3430d6124dd71cdc",
+      "note": null
+    },
+    {
+      "path": "assets/articles/food-allergy-perception.jpg",
+      "status": "saved",
+      "bytes": 38731,
+      "sha256": "5bf80d0f8cbf5a9ad23ceec36c773afa487fd49cd247be9dc0566fa6bcbae100",
+      "note": null
+    },
+    {
+      "path": "assets/articles/food-noise.jpg",
+      "status": "saved",
+      "bytes": 41159,
+      "sha256": "a670a85170cdc5e796a2b63350b3477c266c42c8a54cf7eff0007612088139b1",
+      "note": null
+    },
+    {
+      "path": "assets/articles/frozen-vs-fresh-food-nutrition.jpg",
+      "status": "saved",
+      "bytes": 78289,
+      "sha256": "21092daf4b835c630939d9da25aed087da20e183fb20f2997f05f25f1aee56e7",
+      "note": null
+    },
+    {
+      "path": "assets/articles/gathering-meals-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 87001,
+      "sha256": "067f112e11944fa530d99ffafffd7afcddd66614af4e63abc1633a497c02c31a",
+      "note": null
+    },
+    {
+      "path": "assets/articles/glycogen-water-weight.jpg",
+      "status": "saved",
+      "bytes": 42931,
+      "sha256": "ff0ae89f349df1fa79d7e7726bd47dcea1a4e7ae1379efae057945cd83961479",
+      "note": null
+    },
+    {
+      "path": "assets/articles/gut-microbiome-weight-gain.jpg",
+      "status": "saved",
+      "bytes": 54929,
+      "sha256": "92f4cb4d875ee648e9473c657314bde555797d3175a998e5d4bd3a8bda3aec10",
+      "note": null
+    },
+    {
+      "path": "assets/articles/insulin-fat-storage.jpg",
+      "status": "saved",
+      "bytes": 39931,
+      "sha256": "0e2c753711b978a255dcb4d441939df841adb6af045d37e836737206cf5a4236",
+      "note": null
+    },
+    {
+      "path": "assets/articles/japan-obesity-rate-lifestyle.jpg",
+      "status": "saved",
+      "bytes": 88219,
+      "sha256": "4889aa971cd55e913efba54c4e0442488c949b5a9b488be85a29b0e2a9c34d95",
+      "note": null
+    },
+    {
+      "path": "assets/articles/junk-food-calorie-deficit.jpg",
+      "status": "saved",
+      "bytes": 33558,
+      "sha256": "5fb8167717a4549c10ebc3f38ad7d7588f92c5051cf99dc75c6c40757ac73de3",
+      "note": null
+    },
+    {
+      "path": "assets/articles/keto-diet-fat-loss.jpg",
+      "status": "saved",
+      "bytes": 32965,
+      "sha256": "d37583b5c3da24402d393edc8e7b523d9882f263786de65792a9e8ef03dbbb79",
+      "note": null
+    },
+    {
+      "path": "assets/articles/late-night-snacking.jpg",
+      "status": "saved",
+      "bytes": 36425,
+      "sha256": "9495bdb354569f7cb0f5f7f81221b0eccdae687921d56d7d169c651171b07473",
+      "note": null
+    },
+    {
+      "path": "assets/articles/marathon-calories-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 54499,
+      "sha256": "093d3ec2ed8af3c47eb287da9a2a2255f302d2b3d2773c8c62b125f77da6e866",
+      "note": null
+    },
+    {
+      "path": "assets/articles/mcdonalds-while-dieting.jpg",
+      "status": "saved",
+      "bytes": 48434,
+      "sha256": "3497e8afb7f544d1dbca5208ea46252e16eca5230dfe20f4ed1c5d77cf0ca4af",
+      "note": null
+    },
+    {
+      "path": "assets/articles/meal-replacement-worth-it.jpg",
+      "status": "saved",
+      "bytes": 67744,
+      "sha256": "5b737f65fbdc2fca61ac5581a1e10470810cd38b04acfd77604d808002d11266",
+      "note": null
+    },
+    {
+      "path": "assets/articles/metabolic-adaptation-after-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 64690,
+      "sha256": "5f8685878c72f77b8951e9a684d575142dc88913fd36ec55a10ad855b378681a",
+      "note": null
+    },
+    {
+      "path": "assets/articles/metabolism-after-30.jpg",
+      "status": "saved",
+      "bytes": 56645,
+      "sha256": "c51c0e25ea0fb2056d4db210deab7f892458f79928f8a5d7013954be728c0b78",
+      "note": null
+    },
+    {
+      "path": "assets/articles/milk-and-fat-loss.jpg",
+      "status": "saved",
+      "bytes": 29951,
+      "sha256": "bd1931bec96df8ced60925fb5f188f417f2c92069391b0df85427faf4318096c",
+      "note": null
+    },
+    {
+      "path": "assets/articles/milk-vs-oat-milk-blood-sugar.jpg",
+      "status": "saved",
+      "bytes": 41539,
+      "sha256": "e94b14d604b25573f91d2ad76d9fc03b44b11f8a672e35fd7ccdfcc6f826837c",
+      "note": null
+    },
+    {
+      "path": "assets/articles/muscle-burns-calories.jpg",
+      "status": "saved",
+      "bytes": 34182,
+      "sha256": "eb1f46322473cd4b3c189ce448fa65ef69398092200f00d9763568d4a4e4f3c2",
+      "note": null
+    },
+    {
+      "path": "assets/articles/muscle-vs-fat-metabolism.jpg",
+      "status": "saved",
+      "bytes": 69788,
+      "sha256": "46375527a224abf0de497787a47ca75ba55993a8b20e5c03b05f9588d397beb1",
+      "note": null
+    },
+    {
+      "path": "assets/articles/no-rice-body-fat-not-dropping.jpg",
+      "status": "saved",
+      "bytes": 29251,
+      "sha256": "b24a803434447a6773bcb27db73c1c982e5e5762bd43a27056d44aa8c372012e",
+      "note": null
+    },
+    {
+      "path": "assets/articles/oats-and-cholesterol.jpg",
+      "status": "saved",
+      "bytes": 61482,
+      "sha256": "73a4abf30fc4a750bed7381ab457e619724f3ae4be72a8bd99d2848cf477216e",
+      "note": null
+    },
+    {
+      "path": "assets/articles/oreo-ldl-cholesterol-experiment.jpg",
+      "status": "saved",
+      "bytes": 39252,
+      "sha256": "c6152db0641653e62fef6ba0937106008f9f0ff8ac88a21005a8428aa8e50a4e",
+      "note": null
+    },
+    {
+      "path": "assets/articles/pcos-renamed-pmos.jpg",
+      "status": "saved",
+      "bytes": 26488,
+      "sha256": "c83ebfccc2ff449bae865df44bc13fef064fb677a86592a71c250a007d4a7977",
+      "note": null
+    },
+    {
+      "path": "assets/articles/pcos-symptoms-weight-gain.jpg",
+      "status": "saved",
+      "bytes": 45758,
+      "sha256": "1a8c7eb8f17f149bda58884f1d54eb9ad4d2657675b9da74910e888d40442309",
+      "note": null
+    },
+    {
+      "path": "assets/articles/protein-intake-fat-loss.jpg",
+      "status": "saved",
+      "bytes": 36211,
+      "sha256": "0a8f5e2c332664350d309a8d8e86b301215214d5e039d1bfee8fea531d9e5c95",
+      "note": null
+    },
+    {
+      "path": "assets/articles/ramen-soup-spoon-oil.jpg",
+      "status": "saved",
+      "bytes": 46941,
+      "sha256": "788f847839531ce44c5806391a865f15a0c8e27150ffd5e7484219df8877ebc7",
+      "note": null
+    },
+    {
+      "path": "assets/articles/red-meat-and-fat-loss.jpg",
+      "status": "saved",
+      "bytes": 42200,
+      "sha256": "2174918d3baf235f2c32d3466738bc840ba38827bce51bed5878e4e2471dfc80",
+      "note": null
+    },
+    {
+      "path": "assets/articles/sit-ups-belly-fat.jpg",
+      "status": "saved",
+      "bytes": 32754,
+      "sha256": "3347d45643ebc9637ff06854f8033d88664ac572409249802c5057485cfcd63d",
+      "note": null
+    },
+    {
+      "path": "assets/articles/sleep-and-weight-loss.jpg",
+      "status": "saved",
+      "bytes": 29851,
+      "sha256": "fef0259108451c4b96ea11256f0ea98e6b3783aa0063709ee18de094c3f28677",
+      "note": null
+    },
+    {
+      "path": "assets/articles/sleepy-after-lunch.jpg",
+      "status": "saved",
+      "bytes": 42441,
+      "sha256": "5e4bd0b060e6e7f213aac6ac6c72f707abb0aff41ae3c2934828b2a2ba69da51",
+      "note": null
+    },
+    {
+      "path": "assets/articles/soy-milk-fatty-liver.jpg",
+      "status": "saved",
+      "bytes": 37564,
+      "sha256": "51c7c53a3a4d6d8e11136a84f4e08ef2c194c25e7ac63cd9f672c80c9e6c20d9",
+      "note": null
+    },
+    {
+      "path": "assets/articles/spicy-food-calorie-burn.jpg",
+      "status": "saved",
+      "bytes": 66655,
+      "sha256": "d3bd8c019fbfe9215d6b5334a54e5f21e7834d4b3e57e13775fde7e8c35c939e",
+      "note": null
+    },
+    {
+      "path": "assets/articles/spicy-food-inflammation.jpg",
+      "status": "saved",
+      "bytes": 67811,
+      "sha256": "7dfdfc6f3d32386118057a2dd4019ff32737e48d09a99d98e3e9d486d24b9672",
+      "note": null
+    },
+    {
+      "path": "assets/articles/starch-blocker-supplements.jpg",
+      "status": "saved",
+      "bytes": 34949,
+      "sha256": "ea02a63d952acf8edc0a2a94660a9cc4ff267469f76377f35ca9d1f2245d14d4",
+      "note": null
+    },
+    {
+      "path": "assets/articles/stress-craving-sweets.jpg",
+      "status": "saved",
+      "bytes": 68648,
+      "sha256": "ea40b4d0122f936f2bbd3c81354fe364c6004f7b26b528c54a1206dec7792faf",
+      "note": null
+    },
+    {
+      "path": "assets/articles/sweating-more-lose-weight.jpg",
+      "status": "saved",
+      "bytes": 50404,
+      "sha256": "a901f849f940895d8f1ed9ca1ea6b28b27f79e9747c88c7bd7e6b4d8d02df0d9",
+      "note": null
+    },
+    {
+      "path": "assets/articles/triglycerides-vs-cholesterol.jpg",
+      "status": "saved",
+      "bytes": 51150,
+      "sha256": "ff975514fe719f877556d2287f48282195051f72476c3a80f71b4fa9c5cf9456",
+      "note": null
+    },
+    {
+      "path": "assets/articles/vegetables-first-blood-sugar.jpg",
+      "status": "saved",
+      "bytes": 45401,
+      "sha256": "e1fd9bd8e141fdb18540f92119a2fc85f815c610b5bfbbed8a4be6f72045c20e",
+      "note": null
+    },
+    {
+      "path": "assets/articles/visceral-fat-hard-belly.jpg",
+      "status": "saved",
+      "bytes": 58694,
+      "sha256": "7a180143eb1ea5d8e3dc5ce34389066d4414fcdada6edc2ff76e0557f100c992",
+      "note": null
+    },
+    {
+      "path": "assets/articles/vitamin-b-food-or-drug.jpg",
+      "status": "saved",
+      "bytes": 18607,
+      "sha256": "8a1f6ea7edc8debbf17ded3701574215a52415e8cebdf8622857087b45524af1",
+      "note": null
+    },
+    {
+      "path": "assets/articles/walk-before-or-after-meals.jpg",
+      "status": "saved",
+      "bytes": 31808,
+      "sha256": "c1c29495f58b13f1f22afe10c7eb5ae3be82ebe4b610f52c0221c8f9541a4e62",
+      "note": null
+    },
+    {
+      "path": "assets/articles/weight-down-pants-tight.jpg",
+      "status": "saved",
+      "bytes": 20804,
+      "sha256": "cbeadfe13316465844f59afa4c209afb2acad840963b3300682204e6d40778b8",
+      "note": null
+    },
+    {
+      "path": "assets/articles/weight-loss-speed-meaning.jpg",
+      "status": "saved",
+      "bytes": 19516,
+      "sha256": "69f64bf4ee3d5907394ddf50351036286fb6b2bf96ae13f57d35b9dbc7668b41",
+      "note": null
+    },
+    {
+      "path": "assets/articles/why-body-fat-higher-than-others.jpg",
+      "status": "saved",
+      "bytes": 51239,
+      "sha256": "a8e3acaf74bac6b562cebae62982f4a6fb442b7c14feb677acb8c420f5593dd7",
+      "note": null
+    },
+    {
+      "path": "assets/favicon.png",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/logo.jpg",
+      "status": "saved",
+      "bytes": 43405,
+      "sha256": "c1b73981ade0d7bb0c0bb7ed42d691e2cef654177d58034dba84c85d6e35ccbe",
+      "note": null
+    },
+    {
+      "path": "assets/nav.js",
+      "status": "saved",
+      "bytes": 2033,
+      "sha256": "01319377df0dcf724cbcf624888bc8631bbfd3ae6c4b8db29d14d86392fa0a40",
+      "note": null
+    },
+    {
+      "path": "assets/story-dubai.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/story-engineer.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/story-flyer.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/story-huiqin.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/story-jingwen.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/story-xiaoyun.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/style.css",
+      "status": "saved",
+      "bytes": 17174,
+      "sha256": "93ef086a9bfc5dd6f621eb9bd73edb68624591d5ea1887d53972f05a2ae2bdb7",
+      "note": null
+    },
+    {
+      "path": "assets/teacher.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/body-fat-scale.jpg",
+      "status": "saved",
+      "bytes": 27640,
+      "sha256": "55ee5dcfb1f4bdd42145df5a082ea78dd72a1f6a4cc98adc352b1b3d78be517a",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part00",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "8ce8378b8c8d4ea4ff6650dabde4646c3535b0eb3eb92adbaedd0334049adf9c",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part01",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "d0ba5151b51268c5d11a368cabb97a19cc6baa1ab8653f9bb7a5af9faa9bf804",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part02",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "4f8d4fd92d4d3ff5edd205769c846bd4f1717529bc76106836f51597d1379a23",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part03",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "e4d8764f7a6fbaf8d5bb8ecdee1b7a2d9fb6cff15161c28740d21564c95c6c66",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part04",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "91f4846c43650e5cfc9c65bbf1378d83b7c51fb84b97a0191b84820db17d3c9e",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part05",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "05cc8e74fe24d561d3c6fdefa2bead2f05cdc64eaad1cdda4650d321f3e7abf9",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part06",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "1f55802d18a167e6b5e15f7b15bb591d3ad8817d3274c80ca8ae08d5a58caf77",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part07",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "f9e049a7807ae6ab597dbfaef297dee17fcbd1fd227f7b7fbc5e709b8ebf26bd",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part08",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "583229051b7b1023bec786bd83b1ed5f1defcbd81c36acb955486fd533fd0873",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part09",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "b22a07bbb9961258abeafa582dfff9f6d76c8f3947b11495df4fb71cd46ff1b4",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part10",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "12a7f79be3ae8bb7337de6f047659a71705320a32c704c4a6e5c13a62edcb865",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part11",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "98eb79b5bd6875113fd5ceca883c314f8a26498d9a7320e390173ae57be9d879",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part12",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "2f11f2244fd253f3f66264c6cfb3691055a29ec0a40037632c85f2e9b07edbda",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part13",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "5ac87fdc36000f22ba7eb197502f90074c5bbc63f4e77390a119a7685c148256",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part14",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "d159a2465f86648a2c61bc078f4208fe260fba295a2bbcc895fc7ea6b419368c",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part15",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "ef51b1a942a640e3f687c8fb177ac1f13e85b660eed63a1e24dbd009e180fed4",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part16",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "43f26267316214bacc3cb6385a92ef100bada76bd604a94d00f67579c4e03878",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part17",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "daa06ae00a2da72383e9fbe0f82cf01ae79490ba2c9b972165dc0d96c80e6691",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part18",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "394dd7dea8eee8a579085ea62b004bec6f51425378a0725bbef01222403daa92",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part19",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "dff3577b06886f4c5d5d83f2e39510225acfe85b042c1868556b364f5f9feaff",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part20",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "5fac745c63fbdb84f227700fa8a543917c4fd4c387b12fb5128a7a2b74d53981",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part21",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "6bc940f1bb18e0a50b1f2949d37d64d2adeb4adceee7b6a7d73682460de8caf3",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part22",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "3e5033c2eb8c478f59416990bbefbe4e489b71a8b697d06107e41c60d59ce173",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part23",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "962a7f4e57748419afaa3620377cf62853bcf829a125198681623949d7fdb5e9",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part24",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "0fd8e8bd6ee9354987026a068f7d88779240eb572275f3e2532a1bb2e3c783e6",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part25",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "deb2a0c1c86a514bd5511062a6471d7f55a99c4ae7f00397ffbc608a6ac833b1",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part26",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "e24c2e5324af74eb33cecadf651bf6d604dc9dcb0773cee3443ca98f03524fad",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part27",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "c3d33b777f1bbe2d95131e716736c4b2a3110e49e6e59a4301290c304a8a1ba7",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part28",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "014d372572f8022f3755e0d2be53a3258ba9a1b4b33eb5e6005e075f93ebc680",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part29",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "9bc7a15b96ee7d4a50114377e8ed52431ab1f919ce135c022e56fd77b3989a91",
+      "note": null
+    },
+    {
+      "path": "assets/videos/body-fat-scale.part30",
+      "status": "saved",
+      "bytes": 40862,
+      "sha256": "12d3eeab6914c2040e0d82b064009b4177b68b25fd17c14dd8b19a9634a4cce7",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.jpg",
+      "status": "saved",
+      "bytes": 27509,
+      "sha256": "4a4e23ceff3da4484ee4ea4a783a1e7f2470cbbaa496b92d6be1f25fd3ed97cb",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part00",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "97485a3761dc2e024605d404e5fe9d991c50d9d8edf1fbfe3b25b00ad50c99c5",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part01",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "495baf3484615f59aad711d295ad7d197c8e5e8f7d0afa601008581bf40d93a0",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part02",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "b9619b1880c1f0ba06451cb7d1816cd4a91acc5615c755e80a0c1d2200aacaa0",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part03",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "04979fd932890c4dd29a0cd498f78ddf8095771c3f2dfe2a55fbc68bac8c3905",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part04",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "4b0d29d763cbb6ffa9109d49f254cc470daf889e30610444294e08cac43f435f",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part05",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "67d4142b7633efd6e6eb34683ee3fa3e779e33d0dccb5e86e906dc5191b36aa8",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part06",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "4c2eebcb4edb435dbcddb32a2727094157195f68a3b6f9f0a5dad6a476184280",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part07",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "18fc74c89992ac9380daf93b37c557bd0f503c50ab0084080feab838e0b8e3c1",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part08",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "c753584a04f266158c35a02e568874900c2ad4d9e0441055142733eb09f754c6",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part09",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "483760846a0e88f1321ff8c01bb845fdef1e8dcd15eea180bbad97a7cd231fe3",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part10",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "c454db91c1e39da867b5dd0223180519a75a4109488f50ec024683f8fcc3a522",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part11",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "0deeb317d17aeadf99eac697137e56901e210627505aebcfdef83d712b3ac44a",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part12",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "c7fc67aa92aac44692f92ac057848953190bbdf87418fa97eee189b8f286d6f9",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part13",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "a0dc67d1181d0c512eedcf794847ddcfa913b4b1c5fb220c165fab505de9f197",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part14",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "183e2a235802970c5e6650e48eccd26aa3f7e628fde556135b4a75b646fe95aa",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part15",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "b0a073e109fea393b35fa2f33e7e53543a47791625dde15f455e2c028b2b3416",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part16",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "6950f3465fc1f478f46d433e0322cb5331657ddc14fbe30169dba9df2d2807b6",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part17",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "1723ea23ec3d5ac2474ffc87b9d5a0cb06025cd4be0291cb4746af6eacff8da2",
+      "note": null
+    },
+    {
+      "path": "assets/videos/fat-journey.part18",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/fat-journey.part19",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/fat-journey.part20",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/fat-journey.part21",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/fat-journey.part22",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/fat-journey.part23",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/fat-journey.part24",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/fat-journey.part25",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.jpg",
+      "status": "saved",
+      "bytes": 30925,
+      "sha256": "53d009734e7f64c1c39d90d4cbcd6a928735294dd92af66c4c527f0e12f38d11",
+      "note": null
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part00",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part01",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part02",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part03",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "1faedc5cbdf1182661d02d2ff54b4bf9454b34bbf6b294192ea7a02d2440a808",
+      "note": null
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part04",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part05",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part06",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part07",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part08",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part09",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "8ce8a2c252c127620ceee932224f1fbb528f5db37ae3704757082b25e6c50767",
+      "note": null
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part10",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part11",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part12",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part13",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part14",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part15",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "9a60db289a9672100a8c98ccff3dd2865a0a64671f4a2ef2183ed49230d371b7",
+      "note": null
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part16",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part17",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part18",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part19",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part20",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part21",
+      "status": "saved",
+      "bytes": 80000,
+      "sha256": "ad6d35c2fac9315d474a6e6be6996848f2f7a1dd0ab3f8dcb663dce67db2c063",
+      "note": null
+    },
+    {
+      "path": "assets/videos/nurse-blood-pressure.part22",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Browser Use cannot open https://couragehealthlab.com/assets/videos/nurse-cough-medicine.jpg in tab 1749792128. Browser reported: net::ERR_HTTP_RESPONSE_CODE_FAILURE"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part00",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part01",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part02",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part03",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Timed out after 15000ms waiting for download."
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part04",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part05",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part06",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part07",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part08",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part09",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part10",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part11",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part12",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part13",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part14",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part15",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does"
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part16",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/nurse-cough-medicine.part17",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.jpg",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part00",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part01",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part02",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part03",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part04",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part05",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part06",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part07",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part08",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part09",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part10",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part11",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part12",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part13",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part14",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part15",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part16",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part17",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part18",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part19",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part20",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part21",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part22",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part23",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part24",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part25",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part26",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part27",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "assets/videos/visceral-fat.part28",
+      "status": "missing",
+      "bytes": null,
+      "sha256": null,
+      "note": "Stopped after HTTP 429 / browser URL policy limits; not attempted."
+    },
+    {
+      "path": "index.html",
+      "status": "saved",
+      "bytes": 52660,
+      "sha256": "cdffcc254cc4b9ca32700ec867808670590ab095716893f9ca55f26094289efe",
+      "note": null
+    },
+    {
+      "path": "learn.html",
+      "status": "saved",
+      "bytes": 28451,
+      "sha256": "f4a6928714e153f09e38d703f74e1cac0acafe8cda7bd78f0520c43de50f459c",
+      "note": null
+    },
+    {
+      "path": "llms.txt",
+      "status": "saved",
+      "bytes": 26900,
+      "sha256": "5e6065631afd848d3ce3fa53a5ab430232c27eea9a4f49192294bc5987526698",
+      "note": null
+    },
+    {
+      "path": "privacy.html",
+      "status": "saved",
+      "bytes": 5838,
+      "sha256": "aa236c684a7dc3065fe42d47e5b6fcf7f9e60faad98285f57731a2207b29911b",
+      "note": null
+    },
+    {
+      "path": "robots.txt",
+      "status": "saved",
+      "bytes": 559,
+      "sha256": "7685f1e84c3ec52a05bbb7efaa637ad6693b461c4fb072a393af9b97b24abbd7",
+      "note": null
+    },
+    {
+      "path": "sitemap.xml",
+      "status": "saved",
+      "bytes": 16114,
+      "sha256": "193ef5746dbd58d82a7fd112377449e7ef747c11f90fac5bea86df0f840b8a68",
+      "note": null
+    },
+    {
+      "path": "vercel.json",
+      "status": "saved",
+      "bytes": 384,
+      "sha256": "8c0d4e3de87c6e7bd9f425962c0b4eb209d9725aa3891ad046282df12b772658",
+      "note": null
+    }
+  ]
+}

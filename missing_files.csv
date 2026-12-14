@@ -1,0 +1,85 @@
+﻿path,status,reason
+assets/favicon.png,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/story-dubai.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/story-engineer.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/story-flyer.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/story-huiqin.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/story-jingwen.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/story-xiaoyun.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/teacher.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/fat-journey.part18,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/fat-journey.part19,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/fat-journey.part20,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/fat-journey.part21,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/fat-journey.part22,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/fat-journey.part23,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/fat-journey.part24,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/fat-journey.part25,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part00,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part01,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part02,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part04,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part05,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part06,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part07,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part08,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part10,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part11,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part12,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part13,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part14,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part16,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part17,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part18,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part19,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part20,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-blood-pressure.part22,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.jpg,missing,Browser Use cannot open https://couragehealthlab.com/assets/videos/nurse-cough-medicine.jpg in tab 1749792128. Browser reported: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+assets/videos/nurse-cough-medicine.part00,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part01,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part02,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part03,missing,download absent: Error: Timed out after 15000ms waiting for download.
+assets/videos/nurse-cough-medicine.part04,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part05,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part06,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part07,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part08,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part09,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part10,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part11,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part12,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part13,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part14,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part15,missing,download absent: Error: Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. You cannot control the requested page. Try a permitted alternate route that does
+assets/videos/nurse-cough-medicine.part16,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/nurse-cough-medicine.part17,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.jpg,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part00,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part01,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part02,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part03,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part04,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part05,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part06,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part07,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part08,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part09,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part10,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part11,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part12,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part13,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part14,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part15,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part16,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part17,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part18,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part19,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part20,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part21,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part22,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part23,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part24,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part25,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part26,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part27,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.
+assets/videos/visceral-fat.part28,missing,Stopped after HTTP 429 / browser URL policy limits; not attempted.

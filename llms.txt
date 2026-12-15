@@ -47,6 +47,7 @@
 - [體重×26就是減脂熱量嗎？公式只是起點，不是答案](https://couragehealthlab.com/articles/calorie-calculation-weight-times-26.html): 體重乘以26的算法有指引依據，但它假設每公斤都一樣耗能。脂肪與肌肉耗能遠低於26大卡，體重越重越容易算過頭，應先估算、執行兩週再調整。
 - [已經熱量赤字了為什麼還沒瘦？問題可能不在意志力](https://couragehealthlab.com/articles/calorie-deficit-not-losing-weight.html): 熱量赤字能解釋體重為什麼下降，卻沒告訴你如何長期做到。超加工食品、睡眠不足與飲食方式是否能持續，都會影響實際吃進多少；先找出卡關原因，比只盯著熱量數字更重要。
 - [減重不用戒麵，要注意的是麵旁邊那些東西](https://couragehealthlab.com/articles/can-you-eat-noodles.html): 同份主食白飯與白麵條熱量相近，吃麵容易胖常是油醬、湯頭與份量。崇銘老師整理研究脈絡、鈉與水腫判讀，以及外食點麵方法。
+- [咖啡、綠茶、雞蛋、B群能加速燃脂嗎？關鍵是熱量缺口](https://couragehealthlab.com/articles/coffee-green-tea-fat-burning.html): 咖啡因與蛋白質能讓消耗多一點，B群是代謝幫手，但效果有限，不能取代熱量缺口。顧好熱量缺口與營養吃夠，才會動用儲存脂肪。
 - [洗冷水澡能減肥嗎？褐色脂肪一天多燒不到20大卡](https://couragehealthlab.com/articles/cold-shower-brown-fat.html): 冷刺激確實可能啟動褐色脂肪，但研究估算一天多燒不到20大卡；冷水澡可當精神習慣，不能當主要減重工具。
 - [喝冷水還是熱水比較能減脂？關鍵其實是喝水量嗎？](https://couragehealthlab.com/articles/cold-vs-warm-water-weight-loss.html): 冷水能提高代謝的說法證據不一致，效果即使存在也很小；熱水也沒有被證實更能減脂。真正較有幫助的是喝足夠的水、餐前適量喝水增加飽足，並把含糖飲料換成白開水。
 - [超商雞胸肉有磷酸鹽，吃久了會洗腎嗎？誰要特別注意](https://couragehealthlab.com/articles/convenience-store-chicken-phosphate.html): 一般健康成人偶爾吃一包超商雞胸肉，不等於會洗腎；但磷酸鹽添加物的磷吸收率較高，腎功能不佳、需控磷或洗腎者要特別小心成分表與總攝取量。
@@ -86,6 +87,7 @@
 - [1公斤肌肉一天只比脂肪多燒約8大卡，增肌能提升代謝嗎？](https://couragehealthlab.com/articles/muscle-vs-fat-metabolism.html): 1公斤肌肉休息時一天約燒13大卡，脂肪約4.5大卡，只差約8大卡。增肌的真正價值在保住肌肉與身形，而不是靠它躺著瘦。
 - [幾個月沒吃白飯，體脂為什麼還是不降？](https://couragehealthlab.com/articles/no-rice-body-fat-not-dropping.html): 戒掉白飯體脂卻不降，問題通常不在白飯本身。DIETFITS 試驗顯示低脂與低碳效果相近；白飯要節制份量與搭配，但不必完全戒掉。
 - [吃燕麥膽固醇反而變高？先檢查吃法、配料與燕麥奶](https://couragehealthlab.com/articles/oats-and-cholesterol.html): 研究多半支持燕麥 β-葡聚醣有助降低 LDL 膽固醇；數字沒變好常和份量不足、即食燕麥太甜、配料熱量太高或整體飲食有關，燕麥奶也不能直接等同一碗原味燕麥。
+- [線上減重陪跑到底有沒有用？研究怎麼說](https://couragehealthlab.com/articles/online-weight-loss-coaching-evidence.html): 線上陪跑不是把訊息發得多就有用。研究顯示，有人看紀錄、給個人化回饋，效果可接近面對面；只靠自動推播，差別就不明顯。
 - [每天吃12片Oreo讓壞膽固醇掉71%？先看這個n=1實驗](https://couragehealthlab.com/articles/oreo-ldl-cholesterol-experiment.html): 2024年Oreo實驗只有一位受試者，而且他原本吃極低碳生酮、LDL已衝到545；數字下降不能推論餅乾能降膽固醇。
 - [多囊性卵巢為什麼改名 PMOS？新名字想提醒什麼？](https://couragehealthlab.com/articles/pcos-renamed-pmos.html): 多囊性卵巢症候群（PCOS）經全球共識改名為多內分泌代謝性卵巢症候群（PMOS），強調它不只是卵巢問題。改名不改變診斷標準，也不能靠症狀自我診斷。
 - [月經不規律、痘痘多、體重下不來，是多囊嗎？先看症狀、別自我診斷](https://couragehealthlab.com/articles/pcos-symptoms-weight-gain.html): 多囊性卵巢症候群影響約 10–13% 育齡女性，但月經亂、長痘、體重卡關不能直接自我診斷；成人需符合三項中的兩項並排除其他原因，體重正常也可能發生。

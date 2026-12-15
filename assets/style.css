@@ -273,7 +273,8 @@ details.faq p{margin:.6em 0 0;color:#3c4a42}
 @media(max-width:760px){.yt-grid{grid-template-columns:1fr}}
 
 /* UX2 preview */
-.drawer-line-cta{display:block;margin:14px 0;padding:14px 18px;min-height:48px;background:#06c755;color:#fff!important;border-radius:999px;text-align:center;font-weight:700}
+.drawer-line-cta{display:none}
+@media(max-width:900px){.js .main-nav .drawer-line-cta{display:block;margin:14px 0;padding:14px 18px;min-height:48px;background:#06c755;color:#fff!important;border-radius:999px;text-align:center;font-weight:700}}
 .main-nav a.nav-current{font-weight:800;text-decoration:underline;text-underline-offset:6px}
 .entry-card .more{display:inline-block;padding:12px 4px;min-height:44px;font-weight:700}
 .knowledge-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}

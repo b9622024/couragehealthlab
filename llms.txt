@@ -9,6 +9,7 @@
 - [可樂吉減重陪跑方法](https://couragehealthlab.com/method.html): 工程師邏輯與四步陪跑流程、研究依據與限制
 - [三天體驗](https://couragehealthlab.com/trial.html): 三天找出卡點的體驗方式與開始前說明
 - [健康知識專區](https://couragehealthlab.com/knowledge.html): 衛教文章與科普影片整合入口
+- [健康科普影音專區](https://couragehealthlab.com/videos/): 原創衛教短影片列表，可依主題分類與關鍵字搜尋，每支附完整文章
 - [免費行動測驗](https://couragehealthlab.com/quiz.html): 星數減脂行動測驗與取得解析方式
 - [常見問題](https://couragehealthlab.com/faq.html): 陪跑、費用、產品與測驗常見問題
 - [健康知識文章](https://couragehealthlab.com/articles/): 持續更新的衛教文章，附參考資料與研究限制

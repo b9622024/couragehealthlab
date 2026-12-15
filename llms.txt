@@ -5,6 +5,12 @@
 ## 主要頁面
 - [首頁](https://couragehealthlab.com/): 服務介紹、陪跑方式、學員故事、常見問題
 - [關於崇銘老師](https://couragehealthlab.com/about): 作者介紹、減重陪跑方式、產品使用原則、學員故事
+- [一對一減重陪跑](https://couragehealthlab.com/service.html): 適合對象、每日真人回饋、每週回顧、產品原則與開始方式
+- [可樂吉減重陪跑方法](https://couragehealthlab.com/method.html): 工程師邏輯與四步陪跑流程、研究依據與限制
+- [三天體驗](https://couragehealthlab.com/trial.html): 三天找出卡點的體驗方式與開始前說明
+- [健康知識專區](https://couragehealthlab.com/knowledge.html): 衛教文章與科普影片整合入口
+- [免費行動測驗](https://couragehealthlab.com/quiz.html): 星數減脂行動測驗與取得解析方式
+- [常見問題](https://couragehealthlab.com/faq.html): 陪跑、費用、產品與測驗常見問題
 - [健康知識文章](https://couragehealthlab.com/articles/): 持續更新的衛教文章，附參考資料與研究限制
 - [星數減脂行動測驗](https://couragehealthlab.com/quiz): 約 3 分鐘，找出減脂卡點類型
 - [LINE 官方帳號](https://couragehealthlab.com/line): 免費諮詢與測驗解析聯絡入口

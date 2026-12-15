@@ -271,3 +271,17 @@ details.faq p{margin:.6em 0 0;color:#3c4a42}
 .yt-lite button span{background:rgba(255,0,51,.92);padding:12px 20px;border-radius:999px}
 .yt-lite iframe{width:100%;aspect-ratio:9/16;border:0;display:block}
 @media(max-width:760px){.yt-grid{grid-template-columns:1fr}}
+
+/* UX2 preview */
+.drawer-line-cta{display:block;margin:14px 0;padding:14px 18px;min-height:48px;background:#06c755;color:#fff!important;border-radius:999px;text-align:center;font-weight:700}
+.main-nav a.nav-current{font-weight:800;text-decoration:underline;text-underline-offset:6px}
+.entry-card .more{display:inline-block;padding:12px 4px;min-height:44px;font-weight:700}
+.knowledge-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.knowledge-tabs a{padding:12px 18px;min-height:44px;border:1px solid #cbd5c0;border-radius:999px}
+.knowledge-tabs a.is-active{background:#143d2c;color:#fff}
+.knowledge-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.knowledge-search input{flex:1 1 220px;min-height:48px;padding:12px 14px;font-size:16px;border:1px solid #cbd5c0;border-radius:12px}
+body.nav-open{overflow:hidden}
+.btn,.main-nav a{min-height:44px}
+img,video{max-width:100%;height:auto}
+@media(max-width:640px){body{font-size:17px;line-height:1.75}.entry-grid{grid-template-columns:1fr}}

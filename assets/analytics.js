@@ -20,6 +20,7 @@
     if (/\/line(\?|$)|line\.me/.test(href)) name = 'click_line';
     else if (/\/quiz(\?|$)|birthday-code-fatloss/.test(href)) name = 'click_quiz';
     else if (/\/kit(\?|$)|ai-health/.test(href)) name = 'click_kit';
+    else if (/\/online-coaching\.html(\?|$)/.test(href)) name = 'click_online_coaching';
     else if (/\/service\.html(\?|$)/.test(href)) name = 'click_service';
     if (name) gtag('event', name, { link_url: href, page_path: location.pathname });
   });

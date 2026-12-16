@@ -5,6 +5,7 @@
 ## 主要頁面
 - [首頁](https://couragehealthlab.com/): 服務介紹、陪跑方式、學員故事、常見問題
 - [關於崇銘老師](https://couragehealthlab.com/about): 作者介紹、減重陪跑方式、產品使用原則、學員故事
+- [全台線上減重陪跑](https://couragehealthlab.com/online-coaching.html): 全台灣本島及離島線上參加（已有金門學員經驗）、測驗定位、每日 LINE 真人回饋、三天體驗可寄送、方案含運費、只需體重計、180 天五階段
 - [一對一減重陪跑](https://couragehealthlab.com/service.html): 適合對象、每日真人回饋、每週回顧、產品原則與開始方式
 - [可樂吉減重陪跑方法](https://couragehealthlab.com/method.html): 工程師邏輯與四步陪跑流程、研究依據與限制
 - [三天體驗](https://couragehealthlab.com/trial.html): 三天找出卡點的體驗方式與開始前說明
@@ -16,6 +17,7 @@
 - [星數減脂行動測驗](https://couragehealthlab.com/quiz): 約 3 分鐘，找出減脂卡點類型
 - [LINE 官方帳號](https://couragehealthlab.com/line): 免費諮詢與測驗解析聯絡入口
 - [YouTube 崇銘老師](https://www.youtube.com/@b9622024): 與 IG 同步的健康短影片頻道
+- [AI 健康短影音創作指南](https://couragehealthlab.com/ai-video-guide.html): 選題、開場、文案、視覺節奏與數據優化五關鍵，三支真實影片案例拆解與發布前檢查清單，LINE 免費影片初步診斷
 - [AI 健康創作技能包](https://couragehealthlab.com/kit): 用手機加 AI 製作健康短影片的免費技能包
 
 ## 陪跑服務透明資訊
@@ -54,6 +56,7 @@
 - [體重×26就是減脂熱量嗎？公式只是起點，不是答案](https://couragehealthlab.com/articles/calorie-calculation-weight-times-26.html): 體重乘以26的算法有指引依據，但它假設每公斤都一樣耗能。脂肪與肌肉耗能遠低於26大卡，體重越重越容易算過頭，應先估算、執行兩週再調整。
 - [已經熱量赤字了為什麼還沒瘦？問題可能不在意志力](https://couragehealthlab.com/articles/calorie-deficit-not-losing-weight.html): 熱量赤字能解釋體重為什麼下降，卻沒告訴你如何長期做到。超加工食品、睡眠不足與飲食方式是否能持續，都會影響實際吃進多少；先找出卡關原因，比只盯著熱量數字更重要。
 - [減重不用戒麵，要注意的是麵旁邊那些東西](https://couragehealthlab.com/articles/can-you-eat-noodles.html): 同份主食白飯與白麵條熱量相近，吃麵容易胖常是油醬、湯頭與份量。崇銘老師整理研究脈絡、鈉與水腫判讀，以及外食點麵方法。
+- [減脂需要吃肌酸嗎？肌酸不會燒脂肪，先顧熱量、蛋白質與阻力訓練](https://couragehealthlab.com/articles/creatine-fat-loss.html): 肌酸不是燃脂產品，它像幫重訓多撐幾下的能量零錢包。減脂先顧熱量缺口、蛋白質與阻力訓練，練穩了再評估肌酸。
 - [咖啡、綠茶、雞蛋、B群能加速燃脂嗎？關鍵是熱量缺口](https://couragehealthlab.com/articles/coffee-green-tea-fat-burning.html): 咖啡因與蛋白質能讓消耗多一點，B群是代謝幫手，但效果有限，不能取代熱量缺口。顧好熱量缺口與營養吃夠，才會動用儲存脂肪。
 - [洗冷水澡能減肥嗎？褐色脂肪一天多燒不到20大卡](https://couragehealthlab.com/articles/cold-shower-brown-fat.html): 冷刺激確實可能啟動褐色脂肪，但研究估算一天多燒不到20大卡；冷水澡可當精神習慣，不能當主要減重工具。
 - [喝冷水還是熱水比較能減脂？關鍵其實是喝水量嗎？](https://couragehealthlab.com/articles/cold-vs-warm-water-weight-loss.html): 冷水能提高代謝的說法證據不一致，效果即使存在也很小；熱水也沒有被證實更能減脂。真正較有幫助的是喝足夠的水、餐前適量喝水增加飽足，並把含糖飲料換成白開水。
